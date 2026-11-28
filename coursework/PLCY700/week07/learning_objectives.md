@@ -111,7 +111,7 @@ For the complete minute-by-minute recording roadmap — timing breakdown, sectio
 This module's course readings (causal theory of policy problems, efficiency vs. equity trade-offs) underpin *why* a research question matters — frame the presentation's research question in terms of the causal mechanism it investigates (e.g., does predictive AI + interoperable digital health infrastructure *cause* a reduction in reactive crisis spending?) and note where the capstone's angle raises efficiency/equity tensions (e.g., resource allocation between infrastructure investment and immediate care access in emerging economies).
 
 ## Quick Links
-- Completed quiz (matching answers + essays): [assignments/quiz_causal_mechanisms_equity_efficiency.md](assignments/quiz_causal_mechanisms_equity_efficiency.md)
+- Quiz study aid (matching answers + essays): [study_notes/quiz_causal_mechanisms_equity_efficiency.md](study_notes/quiz_causal_mechanisms_equity_efficiency.md)
 - Quiz study guide & practice exam: [study_notes/week7_quiz_study_guide_practice_exam.md](study_notes/week7_quiz_study_guide_practice_exam.md)
 - Assignments: [study_notes/presentation_roadmap.md](study_notes/presentation_roadmap.md) (presentation rehearsal guide + scripts), [assignments/](assignments/) (peer reply drafts)
 - Feedback: [feedback/feedback.md](feedback/feedback.md)
