@@ -160,8 +160,8 @@ _(Same as Week 1 per Prof. Root's standing guidance; see [../week01/learning_obj
   - [assignments/discussion_reply_02_week02.md](assignments/discussion_reply_02_week02.md) — Winthrop sacrifice/Morgan  
   - [assignments/discussion_reply_03_week02.md](assignments/discussion_reply_03_week02.md) — China Warring States contrast
 - **Supplementary Study Materials:**
-  - [assignments/mexico_constitution_1917_study_notes.md](assignments/mexico_constitution_1917_study_notes.md) — Deep-dive on how Mexico's 1917 Constitution was elite-designed and lacked grassroots legitimacy (comparative counter-example to U.S. founding)
-  - [assignments/right_to_revolution_mexico_study_notes.md](assignments/right_to_revolution_mexico_study_notes.md) — Analysis of how Mexico's Constitution embeds "popular sovereignty" over "rule of law," creating institutional fragility and chronic legal ambiguity
+  - [study_notes/mexico_constitution_1917_study_notes.md](study_notes/mexico_constitution_1917_study_notes.md) — Deep-dive on how Mexico's 1917 Constitution was elite-designed and lacked grassroots legitimacy (comparative counter-example to U.S. founding)
+  - [study_notes/right_to_revolution_mexico_study_notes.md](study_notes/right_to_revolution_mexico_study_notes.md) — Analysis of how Mexico's Constitution embeds "popular sovereignty" over "rule of law," creating institutional fragility and chronic legal ambiguity
 - **Feedback:** [feedback/](feedback/) — Awaiting Prof. Root's graded feedback
 - **Study Notes:** [study_notes/](study_notes/) — All 7 course reading summaries
 - **Original Source Files:** [original_src_files/](original_src_files/) — PDFs of all assigned readings + supplementary sources (Constitution 1917 docx, Right to Revolution PDF)

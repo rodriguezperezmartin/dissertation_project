@@ -170,7 +170,7 @@ Mexico has neither; this explains why nearly 100 years later, it still lacks the
 
 ## Cross-References
 
-- Week 2 Discussion Reply 1: [discussion_reply_01_week02.md](discussion_reply_01_week02.md) — Mexico Constitution comparative analysis
+- Week 2 Discussion Reply 1: [discussion_reply_01_week02.md](../assignments/discussion_reply_01_week02.md) — Mexico Constitution comparative analysis
 - Study notes on Constitution 1917: [mexico_constitution_1917_study_notes.md](mexico_constitution_1917_study_notes.md)
 - Capstone case study: [capstone/case_studies/mexico_digital_health_mandate_2026.md](../../../../capstone/case_studies/mexico_digital_health_mandate_2026.md)
 - Prof. Root's "People Before Parchment" framework: [../learning_objectives.md](../learning_objectives.md#prof-erik-roots-key-points-from-week-2-video-lecture)

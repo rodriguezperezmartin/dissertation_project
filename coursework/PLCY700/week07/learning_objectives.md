@@ -11,7 +11,7 @@ Upon successful completion of this module, you will be able to:
 
 **Core Learning Activity:** Record and post a 4–5 minute video oral presentation of your Week 4 Literature Assessment and Research Question, then post two peer-reply comments (150+ words each). This module also includes a 70-point, 13-question quiz on causal mechanisms, equity, and efficiency (due Oct 11, 60-minute limit, 1 attempt).
 
-**Status: Quiz complete (2026-10-11). Oral presentation video recorded and posted (2026-10-15)** — see [assignments/presentation_roadmap.md](assignments/presentation_roadmap.md) for the delivered script. **Peer replies submitted** — positive feedback received (see [feedback/feedback.md](feedback/feedback.md)); reply content not separately archived in this repo.
+**Status: Quiz complete (2026-10-11). Oral presentation video recorded and posted (2026-10-15)** — see [study_notes/presentation_roadmap.md](study_notes/presentation_roadmap.md) for the delivered script. **Peer replies submitted** — positive feedback received (see [feedback/feedback.md](feedback/feedback.md)); reply content not separately archived in this repo.
 
 ## Instructor's Weekly Announcement (Dr. Boykin, verbatim, 2026-10-05)
 This week's focus is on causal theories in public policy. Causal theories address what causes a particular problem and what intervention will alleviate that problem. Causal theories, as you might expect, form the foundation from which public policies are created. You will take a quiz this week over these concepts.
@@ -29,7 +29,7 @@ Dr. Boykin
 - **Birkland, T. A.** — *An Introduction to the Policy Process*, Chapter 9
 - **Stone, D.** — *Policy Paradox: The Art of Political Decision Making*, Chapters 2 and 3
 
-**Quiz study guide (complete):** [assignments/week7_quiz_study_guide_practice_exam.md](assignments/week7_quiz_study_guide_practice_exam.md) — covers Birkland Ch. 9's causal story typology (accidental/inadvertent/mechanical/intentional cause), Stone Ch. 2 (equity, the Chocolate Cake Parable, horizontal/vertical equity), and Stone Ch. 3 (market vs. polis efficiency, the efficiency-equity trade-off critique), plus a 13-question practice exam with full answer key and scoring rubrics.
+**Quiz study guide (complete):** [study_notes/week7_quiz_study_guide_practice_exam.md](study_notes/week7_quiz_study_guide_practice_exam.md) — covers Birkland Ch. 9's causal story typology (accidental/inadvertent/mechanical/intentional cause), Stone Ch. 2 (equity, the Chocolate Cake Parable, horizontal/vertical equity), and Stone Ch. 3 (market vs. polis efficiency, the efficiency-equity trade-off critique), plus a 13-question practice exam with full answer key and scoring rubrics.
 
 ## Quiz: Causal Mechanisms, Equity, and Efficiency — Official Instructions (Verbatim)
 - **Due:** Oct 11 at 11:59 p.m. (ET), Sunday of Module 7: Week 7
@@ -102,18 +102,18 @@ The 4–5 minute video must clearly and logically cover, in order:
 Build the presentation script/outline directly from the completed Week 4 assignment rather than starting from scratch:
 - [week04/assignments/literature_assessment_findings.md](../week04/assignments/literature_assessment_findings.md) — themes, weaknesses, implications, draft research question
 - [week04/assignments/final_literature_review.md](../week04/assignments/final_literature_review.md) — final submitted paper with full APA references
-- [week04/assignments/rubric_notes_outline.md](../week04/assignments/rubric_notes_outline.md) — notes mapped to each grading criterion
+- [week04/study_notes/rubric_notes_outline.md](../week04/study_notes/rubric_notes_outline.md) — notes mapped to each grading criterion
 
 ## Presentation Roadmap (Full Rehearsal Guide)
-For the complete minute-by-minute recording roadmap — timing breakdown, section-by-section talking points with citations, the causal-theory framing, the efficiency vs. equity tension, and a pre/post-recording checklist — see [assignments/presentation_roadmap.md](assignments/presentation_roadmap.md).
+For the complete minute-by-minute recording roadmap — timing breakdown, section-by-section talking points with citations, the causal-theory framing, the efficiency vs. equity tension, and a pre/post-recording checklist — see [study_notes/presentation_roadmap.md](study_notes/presentation_roadmap.md)).
 
 ## Reading Guidance: Causal Theories & Efficiency vs. Equity
 This module's course readings (causal theory of policy problems, efficiency vs. equity trade-offs) underpin *why* a research question matters — frame the presentation's research question in terms of the causal mechanism it investigates (e.g., does predictive AI + interoperable digital health infrastructure *cause* a reduction in reactive crisis spending?) and note where the capstone's angle raises efficiency/equity tensions (e.g., resource allocation between infrastructure investment and immediate care access in emerging economies).
 
 ## Quick Links
 - Completed quiz (matching answers + essays): [assignments/quiz_causal_mechanisms_equity_efficiency.md](assignments/quiz_causal_mechanisms_equity_efficiency.md)
-- Quiz study guide & practice exam: [assignments/week7_quiz_study_guide_practice_exam.md](assignments/week7_quiz_study_guide_practice_exam.md)
-- Assignments: [assignments/presentation_roadmap.md](assignments/presentation_roadmap.md) (presentation rehearsal guide + scripts), [assignments/](assignments/) (peer reply drafts)
+- Quiz study guide & practice exam: [study_notes/week7_quiz_study_guide_practice_exam.md](study_notes/week7_quiz_study_guide_practice_exam.md)
+- Assignments: [study_notes/presentation_roadmap.md](study_notes/presentation_roadmap.md) (presentation rehearsal guide + scripts), [assignments/](assignments/) (peer reply drafts)
 - Feedback: [feedback/feedback.md](feedback/feedback.md)
 - Original source files: [original_src_files/](original_src_files/) (empty — not yet uploaded)
 - Course overview: [../course_overview.md](../course_overview.md)

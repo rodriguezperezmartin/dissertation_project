@@ -78,6 +78,6 @@ Tocqueville's insistence on understanding the "parts" before the "whole" is dire
 - **Week 4 McClellan reading (Imperial Roots):** [mcclellan_imperial_roots_american_federalism_pp289-297.md](mcclellan_imperial_roots_american_federalism_pp289-297.md) — the historical-legal argument that parallels Tocqueville's methodological claim
 - **Week 4 McClellan reading (Articles of Confederation):** [mcclellan_articles_of_confederation_pp121-163.md](mcclellan_articles_of_confederation_pp121-163.md) — structural evidence of states-first federalism
 - **Dr. Ross Week 4 video:** [dr_jason_ross_week4_video.md](dr_jason_ross_week4_video.md) — Ross explicitly connects Tocqueville's township analysis to the broader concept of federalism as constitutive of American political life
-- **Professor's introduction (Week 4):** [../assignments/professor_introduction_week04.md](../assignments/professor_introduction_week04.md) — Prof. Root's questions about whether states remain genuinely sovereign "today" directly build on this chapter
+- **Professor's introduction (Week 4):** [professor_introduction_week04.md](professor_introduction_week04.md) — Prof. Root's questions about whether states remain genuinely sovereign "today" directly build on this chapter
 
 **Note for the student:** This summary is prepared as a study aid synthesizing the well-established scholarly content of this chapter to guide your reading and discussion preparation. Annotate and verify specific quotations and translation wording against your own copy of the text as you read.

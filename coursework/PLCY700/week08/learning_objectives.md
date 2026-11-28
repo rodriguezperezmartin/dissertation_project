@@ -56,7 +56,7 @@ In a capstone examining digital infrastructure and predictive healthcare in emer
 - **Birkland, T. A.** — *An Introduction to the Policy Process*, Chapters 10–11
 - **Stone, D.** — *Policy Paradox: The Art of Political Decision Making*, Chapters 12–16
 
-**Reading notes (complete):** [assignments/reading_chapter_notes.md](assignments/reading_chapter_notes.md) — covers Birkland Ch. 10 (Policy Implementation, Failure, and Learning) & Ch. 11 (Science and Models of the Policy Process — MSF, PET, ACF, IAD, Social Construction of Target Populations), and Stone Ch. 12 (Inducements), Ch. 13 (Rules), Ch. 14 (Facts), Ch. 15 (Rights), and Ch. 16 (Powers).
+**Reading notes (complete):** [study_notes/reading_chapter_notes.md](study_notes/reading_chapter_notes.md) — covers Birkland Ch. 10 (Policy Implementation, Failure, and Learning) & Ch. 11 (Science and Models of the Policy Process — MSF, PET, ACF, IAD, Social Construction of Target Populations), and Stone Ch. 12 (Inducements), Ch. 13 (Rules), Ch. 14 (Facts), Ch. 15 (Rights), and Ch. 16 (Powers).
 
 ---
 
@@ -83,13 +83,13 @@ The student will post one thread of 1,000–1,250 words by 11:59 p.m. (ET) on Th
 **Peer replies: Complete.** Two replies posted — see [assignments/discussion_replies.md](assignments/discussion_replies.md) (~382 and ~379 words; slightly under the 400–500 word target).
 
 ## Dr. Jason Ross — "Why Are You Here?" (Required Viewing, Final Week)
-Associate Dean/Professor, Helms School of Government, Liberty University. A reflection on why doctoral students enter the program, the demands on family/finances/time, the student's full ownership of their own research topic (faculty advise but do not assign capstone topics), the importance of narrowing a research focus as early as possible, and the program's Christian worldview mission. Full transcript and key takeaways: [assignments/dr_ross_why_are_you_here_transcript.md](assignments/dr_ross_why_are_you_here_transcript.md).
+Associate Dean/Professor, Helms School of Government, Liberty University. A reflection on why doctoral students enter the program, the demands on family/finances/time, the student's full ownership of their own research topic (faculty advise but do not assign capstone topics), the importance of narrowing a research focus as early as possible, and the program's Christian worldview mission. Full transcript and key takeaways: [study_notes/dr_ross_why_are_you_here_transcript.md](study_notes/dr_ross_why_are_you_here_transcript.md).
 
 ## Quick Links
 - Submitted discussion thread: [assignments/science_and_theory_homework.md](assignments/science_and_theory_homework.md)
 - Peer replies: [assignments/discussion_replies.md](assignments/discussion_replies.md)
-- Reading notes: [assignments/reading_chapter_notes.md](assignments/reading_chapter_notes.md)
-- Dr. Ross "Why Are You Here?" transcript: [assignments/dr_ross_why_are_you_here_transcript.md](assignments/dr_ross_why_are_you_here_transcript.md)
+- Reading notes: [study_notes/reading_chapter_notes.md](study_notes/reading_chapter_notes.md)
+- Dr. Ross "Why Are You Here?" transcript: [study_notes/dr_ross_why_are_you_here_transcript.md](study_notes/dr_ross_why_are_you_here_transcript.md)
 - Feedback: [feedback/feedback.md](feedback/feedback.md) — fully positive (also carries the **final class grade: 997/1010** for the whole course)
 - Original source files: [original_src_files/](original_src_files/) (submitted .docx files)
 - Course overview: [../course_overview.md](../course_overview.md)

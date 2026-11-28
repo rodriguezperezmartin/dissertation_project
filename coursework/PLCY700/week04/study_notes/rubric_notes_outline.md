@@ -1,6 +1,6 @@
 # Week 4 — Rubric-Aligned Notes & Outline (Preliminary Draft)
 
-Working notes mapped directly to Dr. Boykin's grading rubric, based on the 10 sources in [capstone/literature_review/direct_sources/](../../../../capstone/literature_review/direct_sources/). Use this as the outline/skeleton before drafting the final 2,000–2,500 word Literature Assessment. See [literature_assessment_findings.md](literature_assessment_findings.md) for the fuller narrative answers to the assignment's specific questions.
+Working notes mapped directly to Dr. Boykin's grading rubric, based on the 10 sources in [capstone/literature_review/direct_sources/](../../../../capstone/literature_review/direct_sources/). Use this as the outline/skeleton before drafting the final 2,000–2,500 word Literature Assessment. See [literature_assessment_findings.md](../assignments/literature_assessment_findings.md) for the fuller narrative answers to the assignment's specific questions.
 
 ## The 10 Sources (working shorthand names)
 1. **Wu et al. (2009)** — Healthcare Technology Management (HTM) competency & IT-healthcare partnerships (Taiwan, quantitative/PLS)
@@ -37,7 +37,7 @@ Candidate implications (need 3+):
 4. **Equity-focused sources (2, 5, 7, 8) suggest future work should pair technology-adoption research with access-barrier research** — currently they run on separate tracks in this literature.
 
 ## Criterion 4 — Scientific Research Question (23 pts)
-Draft, falsifiable, testable, follows from the literature (see [literature_assessment_findings.md](literature_assessment_findings.md) for full reasoning and how it ties to the capstone's current leading question in [research_questions.md](../../../../capstone/research_questions.md)):
+Draft, falsifiable, testable, follows from the literature (see [literature_assessment_findings.md](../assignments/literature_assessment_findings.md) for full reasoning and how it ties to the capstone's current leading question in [research_questions.md](../../../../capstone/research_questions.md)):
 
 > To what extent does organizational and professional acceptance of data-driven digital health technologies (e.g., business intelligence, AI, IoT) mediate whether healthcare institutions shift from reactive to proactive resource allocation?
 

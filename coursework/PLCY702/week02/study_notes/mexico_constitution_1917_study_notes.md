@@ -114,7 +114,7 @@ Library of Congress. (n.d.). *The Mexican Revolution and the United States: Cons
 
 ## Cross-References
 
-- Week 2 Discussion Thread: [discussion_thread_origins_nature_american_constitutionalism.md](discussion_thread_origins_nature_american_constitutionalism.md) — Mexico 1917 mentioned as a comparative case in Reply 1
+- Week 2 Discussion Thread: [discussion_thread_origins_nature_american_constitutionalism.md](../assignments/discussion_thread_origins_nature_american_constitutionalism.md) — Mexico 1917 mentioned as a comparative case in Reply 1
 - Capstone Case Studies: [capstone/case_studies/mexico_digital_health_mandate_2026.md](../../../../capstone/case_studies/mexico_digital_health_mandate_2026.md) — Modern policy implications
 - Course Reading: Fischer, D. H. (1989). *Albion's Seed* — Four subcultures framework (contrast to Mexico's unified, elite-imposed constitution)
 - Course Reading: Lutz, D. S. (1988). *From Covenant to Constitution* — Covenantal formula framework (absent in Mexico 1917)

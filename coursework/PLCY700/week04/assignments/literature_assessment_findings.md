@@ -1,6 +1,6 @@
 # Week 4 — Literature Assessment: Key Findings
 
-Structured findings for the "Literature Assessment and Research Question" assignment, answering each required question directly. Companion to [rubric_notes_outline.md](rubric_notes_outline.md) (rubric-by-rubric notes) — this file follows the assignment's own required structure.
+Structured findings for the "Literature Assessment and Research Question" assignment, answering each required question directly. Companion to [rubric_notes_outline.md](../study_notes/rubric_notes_outline.md) (rubric-by-rubric notes) — this file follows the assignment's own required structure.
 
 **Sources assessed:** the 10 peer-reviewed articles in [capstone/literature_review/direct_sources/files/](../../../../capstone/literature_review/direct_sources/files/) (full citations to be finalized in [direct_sources/annotated_bibliography.md](../../../../capstone/literature_review/direct_sources/annotated_bibliography.md)).
 

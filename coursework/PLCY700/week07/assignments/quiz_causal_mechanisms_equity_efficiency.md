@@ -4,7 +4,7 @@
 **Instructor:** Dr. Scott Boykin
 **Date:** October 11, 2026
 
-Completed quiz submission (70 pts, 13 questions, 60-minute limit, 1 attempt). Companion to the pre-quiz study guide: [week7_quiz_study_guide_practice_exam.md](week7_quiz_study_guide_practice_exam.md).
+Completed quiz submission (70 pts, 13 questions, 60-minute limit, 1 attempt). Companion to the pre-quiz study guide: [week7_quiz_study_guide_practice_exam.md](../study_notes/week7_quiz_study_guide_practice_exam.md).
 
 ---
 

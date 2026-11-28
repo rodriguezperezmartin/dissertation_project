@@ -59,6 +59,6 @@ Prof. Root's emphasis on people's sovereignty, consent, and disenfranchisement p
 
 ## Cross-References
 
-- [Week 3 Discussion Thread](discussion_thread_puritan_ordered_liberty.md) — Student's analysis of Puritan "ordered liberty" relates directly to Prof. Root's sovereignty theme
-- [Week 3 Peer Replies](discussion_replies_week03.md) — Replies on Quaker reciprocal liberty, local participation, and constitutional limits all address centralization/decentralization tension Prof. Root raises
+- [Week 3 Discussion Thread](../assignments/discussion_thread_puritan_ordered_liberty.md) — Student's analysis of Puritan "ordered liberty" relates directly to Prof. Root's sovereignty theme
+- [Week 3 Peer Replies](../assignments/discussion_replies_week03.md) — Replies on Quaker reciprocal liberty, local participation, and constitutional limits all address centralization/decentralization tension Prof. Root raises
 - [Week 3 Learning Objectives](../learning_objectives.md) — Reading list includes Fischer (folkways) and Tocqueville (administration/centralization)

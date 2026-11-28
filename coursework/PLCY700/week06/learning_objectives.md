@@ -43,7 +43,7 @@ Dr. Boykin
 
 **Additional source used for insight:** Buck, S. (1992). [Review of the book *Bureaucracy: What government agencies do and why they do it*, by J. Q. Wilson]. A peer-reviewed journal critique of Wilson's book, used to sharpen the review's own critical analysis of the book's objectives, methods, and target audience. See [original_src_files/Buck-BureaucracyGovernmentAgencies-1992.pdf](original_src_files/Buck-BureaucracyGovernmentAgencies-1992.pdf).
 
-**Full chapter-by-chapter reading notes:** [assignments/book_notes_wilson_bureaucracy.md](assignments/book_notes_wilson_bureaucracy.md) — synopsis, objectives, evidence, conclusions, and capstone application for all 20 chapters; kept as a standing reference for the book review draft and future capstone writing.
+**Full chapter-by-chapter reading notes:** [study_notes/book_notes_wilson_bureaucracy.md](study_notes/book_notes_wilson_bureaucracy.md) — synopsis, objectives, evidence, conclusions, and capstone application for all 20 chapters; kept as a standing reference for the book review draft and future capstone writing.
 
 The original Week 3 selection rationale (for Weiss) remains in [week03/assignments/book_review_discussion.md](../week03/assignments/book_review_discussion.md), Part II, as a historical record of the earlier decision; it is tracked as a direct source in [capstone/literature_review/direct_sources/annotated_bibliography.md](../../../capstone/literature_review/direct_sources/annotated_bibliography.md).
 
@@ -99,7 +99,7 @@ Your Book Review Assignment should be presented in current APA format. It should
 
 ## Critical Reading Guide: *Bureaucracy: What Government Agencies Do and Why They Do It*
 
-As you read Wilson's *Bureaucracy*, keep the following analytical angles in mind to develop a strong, nuanced review. Full chapter-by-chapter notes are in [assignments/book_notes_wilson_bureaucracy.md](assignments/book_notes_wilson_bureaucracy.md).
+As you read Wilson's *Bureaucracy*, keep the following analytical angles in mind to develop a strong, nuanced review. Full chapter-by-chapter notes are in [study_notes/book_notes_wilson_bureaucracy.md](study_notes/book_notes_wilson_bureaucracy.md).
 
 ### 1. Central Thesis & Methodological Approach
 **What to track:**
@@ -162,8 +162,8 @@ This temporal critique will distinguish your review from a purely descriptive su
 
 ## Quick Links
 - **Final submitted book review:** [assignments/book_review_wilson_bureaucracy.md](assignments/book_review_wilson_bureaucracy.md) — APA 7, ~1,785 words
-- **Prep plan & scanning guide:** [assignments/book_review_prep_plan.md](assignments/book_review_prep_plan.md) — plain-language requirements, scanning checklist, prep timeline, and rough outline skeleton to fill in as you read
-- **Reading notes (reference):** [assignments/book_notes_wilson_bureaucracy.md](assignments/book_notes_wilson_bureaucracy.md) — full chapter-by-chapter synopsis, objectives, evidence, conclusions, and capstone application
+- **Prep plan & scanning guide:** [study_notes/book_review_prep_plan.md](study_notes/book_review_prep_plan.md) — plain-language requirements, scanning checklist, prep timeline, and rough outline skeleton to fill in as you read
+- **Reading notes (reference):** [study_notes/book_notes_wilson_bureaucracy.md](study_notes/book_notes_wilson_bureaucracy.md) — full chapter-by-chapter synopsis, objectives, evidence, conclusions, and capstone application
 - **Assignments:** [assignments/](assignments/) (book review draft and final submission)
 - **Feedback:** [feedback/](feedback/) (to be populated upon instructor review)
 - **Original source files:** [original_src_files/](original_src_files/) (Buck (1992) peer-reviewed critique PDF; submitted book review .docx)

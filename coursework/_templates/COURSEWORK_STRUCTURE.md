@@ -21,21 +21,23 @@ coursework/<COURSE_CODE>/
 ```
 weekNN/
 ├── learning_objectives.md   # the ONE overview/study guide for this week
-├── assignments/             # markdown conversions of assignments, quizzes, discussion posts/replies
+├── study_notes/             # ALL study notes, reading summaries, professor materials/transcripts, study aids, prep plans, reference files
+├── assignments/             # homework only: discussion threads, peer replies, papers, completed quizzes, final submissions (markdown)
 ├── feedback/                # markdown conversions of professor feedback
 └── original_src_files/      # archived original uploads (docx, pdf, etc.) — nothing else goes here
 ```
 
 Rules:
-1. **One overview file per week** — `learning_objectives.md`. It contains: Overview, Learning Outcomes, and a **Quick Links** section pointing to that week's `assignments/`, `feedback/`, `original_src_files/`, and back up to `course_overview.md`.
-2. **`assignments/`** holds anything the student produced or analyzed as part of a graded/completed activity — discussion posts, replies, quiz findings/analysis, papers — always converted to markdown (using [assignment_apa7_template.md](assignment_apa7_template.md)), even if it reads like a "study aid."
+1. **One overview file per week** — `learning_objectives.md`. It contains: Overview, Learning Outcomes, and a **Quick Links** section pointing to that week's `study_notes/`, `assignments/`, `feedback/`, `original_src_files/`, and back up to `course_overview.md`.
+2. **`assignments/`** holds only homework and graded or submitted work: discussion posts and replies, papers, completed quizzes, and final submissions — always converted to markdown (using [assignment_apa7_template.md](assignment_apa7_template.md)). Study aids, reading summaries, and planning documents do **not** go here.
 3. **`feedback/`** holds professor feedback, converted to markdown.
 4. **`original_src_files/`** holds the original uploaded file for anything in `assignments/` or `feedback/` (docx, pdf, etc.), so the markdown version can cite it as `**Source:**`. If a week has no uploads yet, keep an empty folder (with `.gitkeep`) so the structure stays visible.
-5. Filenames inside `weekNN/` subfolders **drop the week number** (e.g. `assignments/book_review_discussion.md`, not `week3_book_review_discussion.md`) since the folder path already encodes the week.
+5. Filenames inside `weekNN/` subfolders **drop the week number** (e.g. `study_notes/book_notes_wilson_bureaucracy.md`, not `week6_book_notes_wilson_bureaucracy.md`) since the folder path already encodes the week.
+6. **`study_notes/`** holds everything the student studies or prepares from: reading summaries and study notes, professor introductions, wrap-ups, and video transcripts, study aids, prep plans, and reference PDFs or templates. **Every week has a `study_notes/` folder**, even if it starts empty (with `.gitkeep`).
 
 ## When Adding a New Course
 1. Create `coursework/<COURSE_CODE>/course_overview.md` from this pattern.
-2. Create `weekNN/` folders as weeks start, each with the four items above.
+2. Create `weekNN/` folders as weeks start, each with the five items above (`study_notes/` included).
 3. Update the repo `README.md` index and `PROJECT_STATUS.md` Session Log.
 
 ## Maintenance

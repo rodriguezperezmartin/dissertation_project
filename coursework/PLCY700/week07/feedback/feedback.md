@@ -2,7 +2,7 @@
 
 **Instructor:** Dr. Boykin
 **Type:** Graded assignment feedback — Discussion: Oral Presentation Literature Review/Research Question
-**Assignment context:** [../assignments/presentation_roadmap.md](../assignments/presentation_roadmap.md)
+**Assignment context:** [../study_notes/presentation_roadmap.md](../study_notes/presentation_roadmap.md)
 
 ## Feedback Received
 > Martin,

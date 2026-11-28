@@ -171,7 +171,7 @@ _To be refined once full reading list arrives, but likely to include:_
   - [assignments/discussion_reply_02_week03.md](assignments/discussion_reply_02_week03.md) — Reply to Robert on local participation (~430 words)
   - [assignments/discussion_reply_03_week03.md](assignments/discussion_reply_03_week03.md) — Reply to Amel on constitutional limits (~480 words)
 - Peer replies — combined file: [assignments/discussion_replies_week03.md](assignments/discussion_replies_week03.md) (all three replies with shared metadata)
-- Professor wrap-up: [assignments/professor_wrap_up_week03.md](assignments/professor_wrap_up_week03.md) (Prof. Root's Week 3 summary and key takeaways)
+- Professor wrap-up: [study_notes/professor_wrap_up_week03.md](study_notes/professor_wrap_up_week03.md) (Prof. Root's Week 3 summary and key takeaways)
 - Feedback: [feedback/](feedback/) (empty — awaiting Prof. Root's graded feedback)
 
 **Course Context:**
@@ -191,7 +191,7 @@ _To be refined once full reading list arrives, but likely to include:_
 5. ✅ **Discussion thread submitted** — "Liberty and American Constitutionalism – Module 3" (Puritan "Ordered Liberty" analysis, 1,100+ words, submitted Nov. 12, 2026) — see [assignments/discussion_thread_puritan_ordered_liberty.md](assignments/discussion_thread_puritan_ordered_liberty.md)
 6. ✅ **Peer replies submitted** — 3 replies (Extend/Contrast/Challenge method) addressing Emma (Quaker reciprocal liberty), Robert (local participation), and Amel (constitutional limits); each 250+ words, 2+ sources — see [assignments/discussion_reply_01_week03.md](assignments/discussion_reply_01_week03.md), [assignments/discussion_reply_02_week03.md](assignments/discussion_reply_02_week03.md), [assignments/discussion_reply_03_week03.md](assignments/discussion_reply_03_week03.md) (or combined: [assignments/discussion_replies_week03.md](assignments/discussion_replies_week03.md))
 7. ✅ **Submit replies** — completed Nov. 17, 2026
-8. ✅ **Professor wrap-up received** — Prof. Root's Week 3 summary on De Tocqueville's observations on sovereignty, centralization, and the people's consent — see [assignments/professor_wrap_up_week03.md](assignments/professor_wrap_up_week03.md)
+8. ✅ **Professor wrap-up received** — Prof. Root's Week 3 summary on De Tocqueville's observations on sovereignty, centralization, and the people's consent — see [study_notes/professor_wrap_up_week03.md](study_notes/professor_wrap_up_week03.md)
 9. 📋 **Await graded feedback** from Prof. Root
 
 ---

@@ -55,7 +55,7 @@ Watch for audio commentary on assignments — Prof. Root leaves these selectivel
 | 5 | Hendrickson, *Peace Pact: The Lost World of the American Founding* | General/background (no specific range assigned) | Hendrickson, D. C. (2003). *Peace pact: The lost world of the American founding*. University Press of Kansas. | Founding reframed as an interstate "peace pact" — international-relations lens on federalism | [hendrickson_peace_pact_lost_world_american_founding.md](study_notes/hendrickson_peace_pact_lost_world_american_founding.md) |
 | — | Dr. Jason Ross — Week 4 Video, "Federalism and American Constitutionalism" | N/A | Ross, J. (2026). *Federalism and American constitutionalism* [Video lecture transcript]. PLCY 702, Liberty University. | Colonial origins of federalism; federal British Empire theory; Tocqueville's township thesis; modern relevance | [dr_jason_ross_week4_video.md](study_notes/dr_jason_ross_week4_video.md) |
 
-**Note:** Federalist Paper No. 13 is referenced in Prof. Root's introduction email (see [professor_introduction_week04.md](assignments/professor_introduction_week04.md)) but was not formally included in the confirmed reading list above; consult it as supplementary context on the necessity of union if time allows.
+**Note:** Federalist Paper No. 13 is referenced in Prof. Root's introduction email (see [professor_introduction_week04.md](study_notes/professor_introduction_week04.md)) but was not formally included in the confirmed reading list above; consult it as supplementary context on the necessity of union if time allows.
 
 **Supplementary (recommended but not required):**
 - *Miracle in Philadelphia* — Alternative account of the Philadelphia Convention debates (recommended by Prof. Root as more reliable than McClellan alone)
@@ -68,7 +68,7 @@ Watch for audio commentary on assignments — Prof. Root leaves these selectivel
 **Assignment Type:** Research preparation and thesis refinement  
 **Due Date:** By Sunday 11:59 p.m. ET (Week 4 deadline)  
 **Points:** 100 (28 pts research interest + 15 pts source selection + 27 pts annotation substance + 30 pts grammar/style)  
-**Full Details:** See [ASSIGNMENT_DETAILS_Annotated-Bibliography.md](assignments/ASSIGNMENT_DETAILS_Annotated-Bibliography.md) for complete rubric, formatting requirements, and capstone integration guidance
+**Full Details:** See [ASSIGNMENT_DETAILS_Annotated-Bibliography.md](study_notes/ASSIGNMENT_DETAILS_Annotated-Bibliography.md) for complete rubric, formatting requirements, and capstone integration guidance
 
 ### Assignment Overview
 
@@ -95,7 +95,7 @@ The Annotated Bibliography serves dual purposes:
      - **Methodology/Approach:** How does the author support their thesis? What analytical framework or evidence is used?
      - **Key Findings:** What are the central conclusions?
      - **Relevance/Applicability:** How does this source address constitutional principles relevant to your research question? How does this inform your capstone/policy research on healthcare digital infrastructure in emerging economies?
-   - **Template Reference:** See [REFERENCE_Sample-Annotated-Bibliography-graduate.pdf](assignments/REFERENCE_Sample-Annotated-Bibliography-graduate.pdf) for Liberty University's official format example (title page, alphabetization, annotation structure, APA 7 formatting)
+   - **Template Reference:** See [REFERENCE_Sample-Annotated-Bibliography-graduate.pdf](study_notes/REFERENCE_Sample-Annotated-Bibliography-graduate.pdf) for Liberty University's official format example (title page, alphabetization, annotation structure, APA 7 formatting)
 
 ### Recommended Sources Strategy
 
@@ -126,16 +126,16 @@ Six study notes are in [study_notes/](study_notes/): the three McClellan chapter
 
 **Module Materials:**
 - Introduction: [This file — learning_objectives.md](learning_objectives.md)
-- Prof. Root's guidance email: [professor_introduction_week04.md](assignments/professor_introduction_week04.md)
+- Prof. Root's guidance email: [professor_introduction_week04.md](study_notes/professor_introduction_week04.md)
 - Study notes (5 readings + Dr. Ross video): [study_notes/](study_notes/)
 
 **Assignment Folder:**
-- 👉 **START HERE:** [PLAIN-LANGUAGE-GUIDE_What-You-Are-Doing-This-Week.md](assignments/PLAIN-LANGUAGE-GUIDE_What-You-Are-Doing-This-Week.md) — Simple explanation of the assignment in everyday language (read this first!)
-- Assignment requirements: [ASSIGNMENT_DETAILS_Annotated-Bibliography.md](assignments/ASSIGNMENT_DETAILS_Annotated-Bibliography.md)
-- Process roadmap: [ROADMAP_Annotated-Bibliography-Process.md](assignments/ROADMAP_Annotated-Bibliography-Process.md)
-- Candidate sources log (10 confirmed peer-reviewed, all 3 buckets complete): [CANDIDATE_SOURCES_Annotated-Bibliography.md](assignments/CANDIDATE_SOURCES_Annotated-Bibliography.md)
-- 📝 **Working draft/outline (rubric self-check + citations + annotation prompts):** [DRAFT_Annotated-Bibliography-Working-Outline.md](assignments/DRAFT_Annotated-Bibliography-Working-Outline.md)
-- Sample template: [REFERENCE_Sample-Annotated-Bibliography-graduate.pdf](assignments/REFERENCE_Sample-Annotated-Bibliography-graduate.pdf)
+- 👉 **START HERE:** [PLAIN-LANGUAGE-GUIDE_What-You-Are-Doing-This-Week.md](study_notes/PLAIN-LANGUAGE-GUIDE_What-You-Are-Doing-This-Week.md) — Simple explanation of the assignment in everyday language (read this first!)
+- Assignment requirements: [ASSIGNMENT_DETAILS_Annotated-Bibliography.md](study_notes/ASSIGNMENT_DETAILS_Annotated-Bibliography.md)
+- Process roadmap: [ROADMAP_Annotated-Bibliography-Process.md](study_notes/ROADMAP_Annotated-Bibliography-Process.md)
+- Candidate sources log (10 confirmed peer-reviewed, all 3 buckets complete): [CANDIDATE_SOURCES_Annotated-Bibliography.md](study_notes/CANDIDATE_SOURCES_Annotated-Bibliography.md)
+- 📝 **Working draft/outline (rubric self-check + citations + annotation prompts):** [DRAFT_Annotated-Bibliography-Working-Outline.md](study_notes/DRAFT_Annotated-Bibliography-Working-Outline.md)
+- Sample template: [REFERENCE_Sample-Annotated-Bibliography-graduate.pdf](study_notes/REFERENCE_Sample-Annotated-Bibliography-graduate.pdf)
 - Final annotated bibliography: [assignments/](assignments/) — to be created once research interest + all 10 annotations are drafted in your own words
 
 **Course Context:**
@@ -147,11 +147,11 @@ Six study notes are in [study_notes/](study_notes/): the three McClellan chapter
 
 ## Next Steps
 
-1. 📖 **Read Prof. Root's guidance email** — [professor_introduction_week04.md](assignments/professor_introduction_week04.md) — ✅ done
+1. 📖 **Read Prof. Root's guidance email** — [professor_introduction_week04.md](study_notes/professor_introduction_week04.md) — ✅ done
 2. 📚 **Readings confirmed and study notes created** (Nov. 17, 2026) — ✅ done; see Reading List table above for all 5 readings + Dr. Ross video, each with a comprehensive study note
-3. 🗺️ **Process roadmap drafted** — [ROADMAP_Annotated-Bibliography-Process.md](assignments/ROADMAP_Annotated-Bibliography-Process.md) — ✅ done; six-phase process from reading → research question → literature search → annotations → formatting → submission
+3. 🗺️ **Process roadmap drafted** — [ROADMAP_Annotated-Bibliography-Process.md](study_notes/ROADMAP_Annotated-Bibliography-Process.md) — ✅ done; six-phase process from reading → research question → literature search → annotations → formatting → submission
 4. 📖 **Complete the primary-source readings directly** (don't rely solely on study notes — Prof. Root's guidance warns against over-reliance on secondary summaries)
-5. 🔍 **Begin literature search** for Annotated Bibliography — identify at least 10 peer-reviewed academic sources on constitutionalism + your research interest (healthcare digital infrastructure in emerging economies). Reference: [REFERENCE_Sample-Annotated-Bibliography-graduate.pdf](assignments/REFERENCE_Sample-Annotated-Bibliography-graduate.pdf)
+5. 🔍 **Begin literature search** for Annotated Bibliography — identify at least 10 peer-reviewed academic sources on constitutionalism + your research interest (healthcare digital infrastructure in emerging economies). Reference: [REFERENCE_Sample-Annotated-Bibliography-graduate.pdf](study_notes/REFERENCE_Sample-Annotated-Bibliography-graduate.pdf)
 6. ✍️ **Draft research interest statement** (1 paragraph, 150–200 words) — define public policy area, include program/cognate, culminate in provisional research question connecting Week 4 federalism themes to your capstone focus
 7. 📋 **Complete Annotated Bibliography assignment** — at least 10 sources with APA 7 citations and 200–250 word annotations per source (central thesis, methodology, key findings, relevance to your research question)
 8. 📋 **Format and proofread** — proper title page (name, course, instructor, date), alphabetized sources, grammar/style check (see rubric: 30 pts for grammar/style, 27 pts for annotation substance, 15 pts for source selection, 28 pts for research interest definition = 100 pts total)

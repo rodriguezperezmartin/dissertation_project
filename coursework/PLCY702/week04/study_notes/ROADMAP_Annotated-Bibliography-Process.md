@@ -174,7 +174,7 @@ For each of your 10+ final sources, write a 200–250 word annotation with four 
 ## Phase 6 — Submit and Integrate
 
 1. **Submit via Canvas** before Sunday 11:59 p.m. ET (remember: first submission is graded per LUO policy — do not submit a rough draft expecting to revise later).
-2. **Archive your submission** in [coursework/PLCY702/week04/assignments/final_annotated_bibliography.md](final_annotated_bibliography.md) (submitted Week 4 bibliography).
+2. **Archive your submission** in [coursework/PLCY702/week04/assignments/final_annotated_bibliography.md](../assignments/final_annotated_bibliography.md) (submitted Week 4 bibliography).
 3. **Update tracking files** (per the project's standing maintenance rule):
    - [week04/learning_objectives.md](../learning_objectives.md) — mark Annotated Bibliography status as submitted
    - [course_overview.md](../../course_overview.md) — update Week 4 row
