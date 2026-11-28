@@ -4,15 +4,15 @@
 
 **Purpose:** A complete, one-stop study and rehearsal guide for recording the 4–5 minute video. Organized as a minute-by-minute roadmap mapped to the assignment's required components, pulling directly from your own Week 4 research — use this to internalize your talking points and speak them in your own words (not a verbatim script to read).
 
-**Source material:** [../week04/assignments/literature_assessment_findings.md](../week04/assignments/literature_assessment_findings.md), [../week04/assignments/final_literature_review.md](../week04/assignments/final_literature_review.md), [../week04/feedback/feedback.md](../week04/feedback/feedback.md), [../../../capstone/case_studies/mexico_digital_health_mandate_2026.md](../../../capstone/case_studies/mexico_digital_health_mandate_2026.md)
+**Source material:** [../../week04/assignments/literature_assessment_findings.md](../../week04/assignments/literature_assessment_findings.md), [../../week04/assignments/final_literature_review.md](../../week04/assignments/final_literature_review.md), [../../week04/feedback/feedback.md](../../week04/feedback/feedback.md), [../../../../capstone/case_studies/mexico_digital_health_mandate_2026.md](../../../../capstone/case_studies/mexico_digital_health_mandate_2026.md)
 
 ---
 
 ## 1. Before You Record — Checklist
 
 - [ ] Watch the course's "tips for an effective presentation" video (per Dr. Boykin's Week 7 announcement) — do this first.
-- [ ] Re-read [week04/assignments/literature_assessment_findings.md](../week04/assignments/literature_assessment_findings.md) once, start to finish, to refresh the full argument in your head.
-- [ ] Confirm no Week 4 feedback issues need addressing — correct, feedback was positive (see [week04/feedback/feedback.md](../week04/feedback/feedback.md)). You do not need to change your research question or sources.
+- [ ] Re-read [week04/assignments/literature_assessment_findings.md](../../week04/assignments/literature_assessment_findings.md) once, start to finish, to refresh the full argument in your head.
+- [ ] Confirm no Week 4 feedback issues need addressing — correct, feedback was positive (see [week04/feedback/feedback.md](../../week04/feedback/feedback.md)). You do not need to change your research question or sources.
 - [ ] Prepare simple visual support (slides or on-screen graphics) — at minimum: (1) a title/topic slide, (2) a slide listing your ~10 sources, (3) a slide with your final research question stated in full. Per Dr. Boykin's framing, the presentation should resemble an academic conference talk, so visuals matter.
 - [ ] Set a visible timer while rehearsing — the hard limit is 4–5 minutes. Practice out loud at least twice before recording.
 - [ ] Quiet, well-lit recording space; test audio levels before the real take.

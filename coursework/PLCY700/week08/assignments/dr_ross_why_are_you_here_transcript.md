@@ -13,7 +13,7 @@
 6. **The committee's role:** Your capstone chair/reader will tell you whether your project is viable, whether your research question is properly formulated, and whether your research design is appropriate — but they do not choose the topic or do the work for you.
 
 ## Relevance to This Capstone Project
-Point #4 (narrow your focus early, let every course's material actively feed the literature review/research question) is exactly the practice this repository has been built to support since Week 1 — every coursework assignment has been deliberately steered toward the capstone topic, and `capstone/topic_overview.md`'s "Theoretical Framework" section exists specifically to keep that narrowing process visible and growing across future courses. See [capstone/topic_overview.md](../../../capstone/topic_overview.md).
+Point #4 (narrow your focus early, let every course's material actively feed the literature review/research question) is exactly the practice this repository has been built to support since Week 1 — every coursework assignment has been deliberately steered toward the capstone topic, and `capstone/topic_overview.md`'s "Theoretical Framework" section exists specifically to keep that narrowing process visible and growing across future courses. See [capstone/topic_overview.md](../../../../capstone/topic_overview.md).
 
 ## Full Transcript
 

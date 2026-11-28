@@ -59,7 +59,7 @@ Since you already have full chapter notes, use this scan pass to **re-locate and
 1. **Scan pass (today):** Work through the checklist in §3. Jot page numbers as you go — don't write full sentences yet, just page refs + a 3–5 word tag per item.
 2. **Cross-check against existing notes:** Compare what you found against [book_notes_wilson_bureaucracy.md](book_notes_wilson_bureaucracy.md) — confirm your strongest 3–4 themes and 2–3 weaknesses are consistent between both passes.
 3. **Fill in the rough outline below** with your own bullet points (page numbers + short phrases, not full prose) for each section.
-4. **Check for Week 4 feedback** (once received — see [../week04/feedback/](../week04/feedback/)) and note anywhere the book review should also correct/address that feedback.
+4. **Check for Week 4 feedback** (once received — see [week04/feedback/](../../week04/feedback/)) and note anywhere the book review should also correct/address that feedback.
 5. **Draft the review** in full prose yourself, following the outline order.
 6. **Proofread pass:** read aloud, check word count (1,500–2,000), check APA citations, remove any remaining block quotes.
 

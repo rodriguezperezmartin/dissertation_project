@@ -2,7 +2,7 @@
 
 **Course:** PLCY 702: Founding Era and the Constitution (Prof. Erik S. Root)
 **Module:** Week 5 — Discussion: Equality and American Constitutionalism (9 readings + 1 video)
-**Status:** 🔄 In progress — Module 5 materials received and filed; reading list to be confirmed against Canvas; discussion thread drafted but not yet posted
+**Status:** 🔄 Thread filed (Nov. 28, 2026); posting to Canvas and the three replies (due Sunday, Nov. 29, 11:59 p.m. ET) are pending
 
 ---
 
@@ -38,9 +38,9 @@ Full text of the professor's materials: [assignments/professor_introduction_week
 
 ---
 
-## Reading List (To Be Confirmed Against Canvas)
+## Reading List
 
-The Module 5 email and overview name the works below. Page ranges and the full nine-reading count from the course overview have not yet been confirmed; add them here once the Canvas module is checked.
+All assigned readings and the three student-found scholarly articles are summarized (see the table). Page ranges appear in each summary.
 
 | # | Author/Work | Pages | Citation | Focus Area | Study Notes |
 |---|---|---|---|---|---|

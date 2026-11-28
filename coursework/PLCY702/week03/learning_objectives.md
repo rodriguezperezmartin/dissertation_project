@@ -123,7 +123,7 @@ _To be refined once full reading list arrives, but likely to include:_
 
 **On Slow Reading Discipline:**
 - Apply Lancelot Fletcher's "Slow Reading" principle: stop before you read; assume the author is telling you something essential; read to understand, not to extract passages for citation
-- See [coursework/PLCY702/slow_reading_lists_fletcher_notes.md](../../slow_reading_lists_fletcher_notes.md) for Fletcher's full framework
+- See [coursework/PLCY702/slow_reading_lists_fletcher_notes.md](../slow_reading_lists_fletcher_notes.md) for Fletcher's full framework
 
 **On Peer Replies:**
 - Use the Extend/Contrast/Challenge method (see section below)
@@ -177,7 +177,7 @@ _To be refined once full reading list arrives, but likely to include:_
 **Course Context:**
 - [../course_overview.md](../course_overview.md) — full course map and grade breakdown
 - [../week02/learning_objectives.md](../week02/learning_objectives.md) — Week 2 for reference (scaffold of Fischer's subcultures framework)
-- [../../slow_reading_lists_fletcher_notes.md](../../slow_reading_lists_fletcher_notes.md) — Fletcher on slow reading discipline
+- [../slow_reading_lists_fletcher_notes.md](../slow_reading_lists_fletcher_notes.md) — Fletcher on slow reading discipline
 - [../week01/learning_objectives.md](../week01/learning_objectives.md) — Week 1 for reference on constitutionalism foundations
 
 ---

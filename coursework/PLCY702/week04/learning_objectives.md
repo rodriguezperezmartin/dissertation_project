@@ -2,7 +2,7 @@
 
 **Course:** PLCY 702: Founding Era and the Constitution (Prof. Erik S. Root)  
 **Module:** Week 4 (Halfway Point)  
-**Status:** 🔄 In progress — readings confirmed (Nov. 17, 2026); study notes complete for all 5 readings + Dr. Ross video; Annotated Bibliography submitted on time (final version: [assignments/final_annotated_bibliography.md](assignments/final_annotated_bibliography.md), research interest + 10 annotated sources)
+**Status:** ✅ Submitted and graded (96/100); revision pending (labeled research section per annotation). Final version: [assignments/final_annotated_bibliography.md](assignments/final_annotated_bibliography.md)
 
 ---
 
@@ -95,7 +95,7 @@ The Annotated Bibliography serves dual purposes:
      - **Methodology/Approach:** How does the author support their thesis? What analytical framework or evidence is used?
      - **Key Findings:** What are the central conclusions?
      - **Relevance/Applicability:** How does this source address constitutional principles relevant to your research question? How does this inform your capstone/policy research on healthcare digital infrastructure in emerging economies?
-   - **Template Reference:** See [REFERENCE_Sample-Annotated-Bibliography-graduate.pdf](REFERENCE_Sample-Annotated-Bibliography-graduate.pdf) for Liberty University's official format example (title page, alphabetization, annotation structure, APA 7 formatting)
+   - **Template Reference:** See [REFERENCE_Sample-Annotated-Bibliography-graduate.pdf](assignments/REFERENCE_Sample-Annotated-Bibliography-graduate.pdf) for Liberty University's official format example (title page, alphabetization, annotation structure, APA 7 formatting)
 
 ### Recommended Sources Strategy
 
@@ -156,7 +156,7 @@ Six study notes are in [study_notes/](study_notes/): the three McClellan chapter
 7. 📋 **Complete Annotated Bibliography assignment** — at least 10 sources with APA 7 citations and 200–250 word annotations per source (central thesis, methodology, key findings, relevance to your research question)
 8. 📋 **Format and proofread** — proper title page (name, course, instructor, date), alphabetized sources, grammar/style check (see rubric: 30 pts for grammar/style, 27 pts for annotation substance, 15 pts for source selection, 28 pts for research interest definition = 100 pts total)
 9. 📤 **Submit by Week 4 deadline** — Sunday 11:59 p.m. ET (first submission used for grading per LUO policy)
-10. 🎯 **Integrate findings into capstone** — Add at least 10 annotated sources to [capstone/literature_review/indirect_sources/](../../capstone/literature_review/indirect_sources/) and note connections between federalism/constitutional limits and healthcare policy case studies (Guatemala, Mexico)
+10. 🎯 **Integrate findings into capstone** — Add at least 10 annotated sources to [capstone/literature_review/indirect_sources/](../../../capstone/literature_review/indirect_sources/) and note connections between federalism/constitutional limits and healthcare policy case studies (Guatemala, Mexico)
 
 ---
 

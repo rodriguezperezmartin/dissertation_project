@@ -175,4 +175,4 @@ Mexico has neither; this explains why nearly 100 years later, it still lacks the
 - Capstone case study: [capstone/case_studies/mexico_digital_health_mandate_2026.md](../../../../capstone/case_studies/mexico_digital_health_mandate_2026.md)
 - Prof. Root's "People Before Parchment" framework: [../learning_objectives.md](../learning_objectives.md#prof-erik-roots-key-points-from-week-2-video-lecture)
 - Lutz on covenants: [../../week02/learning_objectives.md#discussion-thread-framework--people-before-parchment](../../week02/learning_objectives.md)
-- Fischer on subcultures: [../study_notes/david_hackett_fischer_albions_seed_four_british_folkways_in_america.md](../study_notes/david_hackett_fischer_albions_seed_four_british_folkways_in_america.md)
+- Fischer on subcultures: [../study_notes/david_hackett_fischer_albion's_seed:_four_british_folkways_in_america.md](../study_notes/david_hackett_fischer_albion's_seed:_four_british_folkways_in_america.md)

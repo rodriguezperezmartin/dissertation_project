@@ -63,7 +63,7 @@ These reforms were **imposed by educated elites**, not bubbling up from pre-exis
 
 **Core question:** Can a constitution succeed if it reflects vs. transforms pre-existing community values?
 
-**Mexico 1917 as a test case:** The Constitution attempted radical transformation (secularization, land redistribution, labor rights) **without organic grassroots buy-in**. Over 100 years later, Mexico's constitution has been amended 200+ times and remains contested—particularly on rule of law, sovereignty, and land rights. (See [the_right_to_revolution_mexico.pdf](the_right_to_revolution_mexico.pdf) for deeper analysis of legitimacy failures.)
+**Mexico 1917 as a test case:** The Constitution attempted radical transformation (secularization, land redistribution, labor rights) **without organic grassroots buy-in**. Over 100 years later, Mexico's constitution has been amended 200+ times and remains contested—particularly on rule of law, sovereignty, and land rights. (See [The Right to Revolution (PDF)](../original_src_files/The%20Right%20to%20Revolution-%20Popular%20Sovereignty,%20Revolution%20and%20the%20Fragility%20of%20the%20Rule%20of%20Law%20in%20Mexico.pdf) for deeper analysis of legitimacy failures.)
 
 **Implication for contemporary policy:** Digital health infrastructure mandates in Mexico (2026 onwards) risk repeating this pattern—top-down elite design without grassroots physician/provider/community adoption.
 
