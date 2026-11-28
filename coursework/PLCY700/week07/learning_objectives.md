@@ -39,7 +39,7 @@ Dr. Boykin
 - **Attempts:** 1 (allows 1 attempt)
 - Covers the Learn material from Module 7: Week 7.
 
-**Status: Complete.** Quiz submitted 2026-10-11 — full question-by-question record (matching answers + both essay responses) archived at [assignments/quiz_causal_mechanisms_equity_efficiency.md](assignments/quiz_causal_mechanisms_equity_efficiency.md).
+**Status: Complete.** Quiz submitted 2026-10-11 — full question-by-question record (matching answers + both essay responses) archived at [study_notes/quiz_causal_mechanisms_equity_efficiency.md](study_notes/quiz_causal_mechanisms_equity_efficiency.md).
 
 ---
 
