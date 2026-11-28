@@ -2,7 +2,7 @@
 
 **Purpose:** Personal reading summary prepared for Week 5 of PLCY 702, covering Jefferson's 1774 pamphlet arguing the colonies' rights against Parliament.
 
-**Source:** Teaching American History edition (introduced and edited by Robert M.S. McDonald), saved locally as `/Users/martinperezrodriguez/Downloads/A Summary View of the Rights of British America - Teaching American History.pdf` (13 pages). Not yet copied into `original_src_files/`.
+**Source:** Teaching American History online edition, [https://teachingamericanhistory.org/document/a-summary-view-of-the-rights-of-british-america-2/](https://teachingamericanhistory.org/document/a-summary-view-of-the-rights-of-british-america-2/), an excerpt edited and introduced by Robert M. S. McDonald (page dated July 30, 1774). A local copy is saved as `/Users/martinperezrodriguez/Downloads/A Summary View of the Rights of British America - Teaching American History.pdf` (13 pages). Not yet copied into `original_src_files/`.
 
 ---
 
@@ -11,7 +11,7 @@
 | Parameter | Details |
 |---|---|
 | Course | PLCY 702: Founding Era and the Constitution (Week 5) |
-| Text Citation | Jefferson, T. (1774). *A Summary View of the Rights of British America*. Williamsburg, VA: Clementina Rind. |
+| Text Citation | Jefferson, T. (1774). *A summary view of the rights of British America* [Excerpt, edited by R. M. S. McDonald]. Teaching American History. https://teachingamericanhistory.org/document/a-summary-view-of-the-rights-of-british-america-2/ |
 | Document Purpose | Executive Summary and Detailed Summary |
 
 ## I. Executive Summary

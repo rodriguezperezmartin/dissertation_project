@@ -2,7 +2,7 @@
 
 **Purpose:** Executive summary of Tocqueville's chapter on why democratic peoples love equality more ardently and enduringly than liberty, for PLCY 702 Week 5 (Equality and American Constitutionalism).
 
-**Source:** Tocqueville, A. de. (2000). *Democracy in America* (H. Mansfield & D. Winthrop, Trans.). University of Chicago Press. (Original work published 1840.) Assigned pages: Vol. II, Part II, pp. 872–880 in the Nolla/Schleifer edition (Liberty Fund). The student's Week 5 summary (`Tocqueville_volumeII_partII_summary_module_5.docx`) was the basis for this file. Check the quotation below against your copy before citing it.
+**Source:** Tocqueville, A. de. (2012). *Democracy in America: In two volumes* (E. Nolla, Ed., & J. T. Schleifer, Trans.). Liberty Fund. (Original work published 1840.) Assigned pages: Vol. II, Part II, pp. 872–880 in the Nolla/Schleifer edition (Liberty Fund). The student's Week 5 summary (`Tocqueville_volumeII_partII_summary_module_5.docx`) was the basis for this file. Check the quotation below against your copy before citing it.
 
 ---
 
@@ -11,7 +11,7 @@
 | Field | Value |
 |-------|-------|
 | **Course** | PLCY 702, Week 5 |
-| **Text Citation** | Tocqueville, A. de. (2000). *Democracy in America* (H. Mansfield & D. Winthrop, Trans.). University of Chicago Press. |
+| **Text Citation** | Tocqueville, A. de. (2012). *Democracy in America: In two volumes* (E. Nolla, Ed., & J. T. Schleifer, Trans.). Liberty Fund. |
 | **Document Purpose** | Reading for Week 5 discussion on equality, liberty, and the "DeT" reading |
 
 ---

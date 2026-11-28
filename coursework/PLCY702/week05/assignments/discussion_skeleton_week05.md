@@ -1,5 +1,7 @@
 # Week 5 Discussion: Skeleton (Outline Only)
 
+> **Superseded:** the submitted thread is in [discussion_thread_equality_american_constitutionalism.md](discussion_thread_equality_american_constitutionalism.md). This outline is kept for reference.
+
 **Prompt:** Describe the egalitarian features of American society noted by its European observers. In what ways did Jefferson's political use of the concept of equality overlap with the social equality these observers noted, or in what ways did it differ or add to theirs? How are 18th-century views of equality consistent or inconsistent with common views today?
 
 **Requirements (instructor's Discussion Assignment Instructions)**
@@ -19,9 +21,9 @@
 
 ### Section 1: Egalitarian features noted by European observers (about 200 words)
 - Crèvecoeur, "What Is an American?": no "great lords" ruling a herd of people; the "new man" who sheds old prejudices. (Cite the reading.)
-- Tocqueville, Vol. II, Pt. II, Ch. 1: "equality of conditions" as a social fact, not equality of outcome. (Cite Mansfield & Winthrop, 2000, once the page is confirmed.)
+- Tocqueville, Vol. II, Pt. II, Ch. 1: "equality of conditions" as a social fact, not equality of outcome. (Cite Nolla & Schleifer, 2012, Vol. II, once the page is confirmed.)
 - Prompt: What specific features did each observer see? Which were social (no aristocracy, land widely held) and which political?
-- Source placeholders (confirmed, from the summary files): **Tocqueville (2000)**, assigned, for the social-equality claim; **Crèvecoeur** (assigned; edition to confirm) for the "new man" passage; **Brown, R. D. (2017), pp. 2–5**, for the shift from "rights of Englishmen" to natural equality.
+- Source placeholders (confirmed, from the summary files): **Tocqueville (2000)**, assigned, for the social-equality claim; **Crèvecoeur** (assigned; Teaching American History, 1782, Letter III) for the "new man" passage; **Brown, R. D. (2017), pp. 2–5**, for the shift from "rights of Englishmen" to natural equality.
 
 ### Section 2: Jefferson's political equality (about 250 words)
 - *Summary View* (1774): rights "given equally and independently to all"; Parliament's claim to govern 4 million "every individual of whom is equal."
@@ -62,7 +64,7 @@ Note: Brown, W. J. (1962) is **not** counted as a scholarly source unless Prof. 
 
 | Source | Type | Counts toward | Pages used | Supports |
 |---|---|---|---|---|
-| Tocqueville (2000), Mansfield & Winthrop trans. | Assigned | Thread, replies | Vol. II, Pt. II, Ch. 1 (see summary) | Social equality; equality of conditions |
+| Tocqueville (2012), Nolla & Schleifer trans. | Assigned | Thread, replies | Vol. II, Pt. II, Ch. 1 (see summary) | Social equality; equality of conditions |
 | Crèvecoeur, "What Is an American?" | Assigned | Thread, replies | Letter III (see summary) | "New man"; no great lords |
 | Fischer (1989), *Albion's Seed* | Assigned | Thread, replies | Four assigned sections (see summary) | Regional stratification |
 | Armitage (2007), *The Declaration of Independence: A Global History* | Assigned | Thread, replies | Bentham review (see summary) | Declaration's reception abroad; the rights argument. **Publisher to verify.** |
@@ -88,7 +90,7 @@ Record each source in a dated bibliography entry before writing it into the thre
 
 ## Open Items Before Posting
 
-- [ ] Confirm the Tocqueville page numbers and the "equality in slavery" line against your Mansfield copy (or the edition the course assigns).
+- [ ] Confirm the Tocqueville page numbers and the "equality in slavery" line against your Liberty Fund copy.
 - [ ] Confirm the *American Quarterly* peer-review status and the Brown (2017) publication year.
 - [ ] Confirm the Armitage publisher and page numbers against the book.
 - [ ] Ask Prof. Root whether Brown, W. J. (1962) counts as a scholarly source.

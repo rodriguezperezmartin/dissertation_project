@@ -45,17 +45,17 @@ The Module 5 email and overview name the works below. Page ranges and the full n
 | # | Author/Work | Pages | Citation | Focus Area | Study Notes |
 |---|---|---|---|---|---|
 | 1 | Fischer, *Albion's Seed* — class structure and division | [Summary](assignments/reading_summary_fischer_rank_ways.md) | Fischer, D. H. (1989). *Albion's seed: Four British folkways in America*. Oxford University Press. | Hierarchy, elites, and the cycle of regimes | TBD |
-| 2 | Crèvecoeur, "What Is an American?" (*Letters from an American Farmer*) | [Summary](assignments/reading_summary_crevecoeur_what_is_an_american.md) | Crèvecoeur, J. H. St. J. de. *Letters from an American farmer*. Edition and year to confirm (the professor's email dates the piece to 1784; the work is usually cited as 1782, so verify the edition used). | Toleration, national identity, and the "new race of men" | TBD |
-| 3 | Jefferson, *A Summary View of the Rights of British America* (1774) | TBD | Jefferson, T. (1774). *A summary view of the rights of British America*. Edition to confirm. | Early statement of rights; charges against the King; slavery | [Summary](assignments/reading_summary_jefferson_summary_view.md) |
+| 2 | Crèvecoeur, "What Is an American?" (*Letters from an American Farmer*) | [Summary](assignments/reading_summary_crevecoeur_what_is_an_american.md) | Crèvecoeur, J. H. St. J. de. (1782). *What is an American?* [Letter III from *Letters from an American farmer*]. Teaching American History. https://teachingamericanhistory.org/document/what-is-an-american/ | Toleration, national identity, and the "new race of men" | TBD |
+| 3 | Jefferson, *A Summary View of the Rights of British America* (1774) | TBD | Jefferson, T. (1774). *A summary view of the rights of British America* [Excerpt, edited by R. M. S. McDonald]. Teaching American History. https://teachingamericanhistory.org/document/a-summary-view-of-the-rights-of-british-america-2/ | Early statement of rights; charges against the King; slavery | [Summary](assignments/reading_summary_jefferson_summary_view.md) |
 | 4 | Jefferson, *Declaration of Independence* (1776) | Full text | Jefferson, T. (1776). *Declaration of independence*. Edition to confirm; see also the founding.com annotation. | Structure and function of "equality"; anti-slavery passage in the original draft | [Summary](assignments/reading_summary_jefferson_draft_declaration.md) |
-| 5 | Tocqueville, *Democracy in America* — equality and the passions (DeT) | [Summary](assignments/reading_summary_tocqueville_democracy_vol2_part2.md) | Tocqueville, A. de. (2000). *Democracy in America* (H. Mansfield & D. Winthrop, Trans.). University of Chicago Press. (Original work published 1835/1840.) | Equality rightly understood versus modern equality; passion for equality | TBD |
+| 5 | Tocqueville, *Democracy in America* — equality and the passions (DeT) | [Summary](assignments/reading_summary_tocqueville_democracy_vol2_part2.md) | Tocqueville, A. de. (2012). *Democracy in America: In two volumes* (E. Nolla, Ed., & J. T. Schleifer, Trans.). Liberty Fund. (Original work published 1835/1840.) | Equality rightly understood versus modern equality; passion for equality | TBD |
 | 6 | Armitage, *The Declaration of Independence: A Global History* — Bentham's short review (1776) | [Summary](assignments/reading_summary_armitage_bentham_review.md) | Armitage, D. (2007). *The declaration of independence: A global history*. Harvard University Press. | Natural rights versus parliamentary sovereignty; the Declaration as foreign-policy document | TBD |
 | 7 | Dr. Ross, Module 5 video lecture (Equality and American Constitutionalism) | [Transcript](assignments/professor_video_transcript_dr_ross_week05.md) | Ross, J. (n.d.). *Module 5: Equality and American constitutionalism* [Video lecture]. Liberty University Canvas. | Equality of conditions as providential fact; Tocqueville and Jefferson's political equality | — |
 | 8 | Brown, R. D. (2017), "The Declaration of Independence and the Mystery of Equality" (scholarly source, student-found) | [Summary](assignments/reading_summary_brown_declaration_mystery_of_equality.md) | Brown, R. D. (2017). The Declaration of Independence and the mystery of equality. In *Self-evident truths: Contesting equal rights from the Revolution to the Civil War* (pp. 1–27). Yale University Press. | Equality as aspiration; natural rights versus rights of Englishmen; slavery and Jefferson's racial views | TBD |
 | 9 | Boulton, A. O. (1995), "The American Paradox: Jeffersonian Equality and Racial Science" (scholarly source, student-found) | [Summary](assignments/reading_summary_boulton_american_paradox_jeffersonian_equality.md) | Boulton, A. O. (1995). The American paradox: Jeffersonian equality and racial science. *American Quarterly*, *47*(3), 467–492. https://doi.org/10.2307/2713297 | "Equal creation" versus racial science; the "box with a false bottom" of equality | TBD |
 | 10 | Brown, W. J. (1962), "Liberty and the Declaration of Independence" (**not counted** as scholarly: professional bar-association essay) | [Summary](assignments/reading_summary_brown_liberty_declaration_1962.md) | Brown, W. J. (1962). Liberty and the Declaration of Independence. *American Bar Association Journal*, *48*(7), 619–623. https://www.jstor.org/stable/25722039 | Three ideas of equality in liberty: individuality, equal opportunity, consent | — |
 
-**Translation:** the student chose the Mansfield & Winthrop (2000) translation, as Prof. Root recommended. Week 3 and Week 4 notes cite the Nolla/Schleifer (2012) edition, so those citations need updating before the thread is finalized.
+**Translation:** the student's edition is Nolla & Schleifer (Liberty Fund; 2010 copyright, 2012 foreword), the same edition used in Weeks 3–4. Prof. Root's Week 3 wrap-up recommends Mansfield's translation for serious scholarly work. Confirm the year against the title page before posting.
 
 **Remaining readings:** all assigned readings and the three student-found articles now have summaries. The Dr. Ross video transcript is filed above. Check the Armitage citation and page numbers against the book.
 
@@ -72,8 +72,18 @@ The Module 5 email and overview name the works below. Page ranges and the full n
 - Post your thread first. Classmates' threads become visible only after you post.
 - Use APA 7 citations and a references list.
 
-**Drafting status:** A full draft was prepared in chat (not yet saved to disk). It must be rewritten in the student's own words before posting, per the course's AI policy (see [../../../feedback_log/feedback_tracker.md](../../../feedback_log/feedback_tracker.md)). Once posted, save the final text to [assignments/](assignments/) using [../../_templates/assignment_apa7_template.md](../../_templates/assignment_apa7_template.md).
+**Grading rubric (Canvas, 100 pts):**
 
+| Criterion | Pts | Advanced | Proficient | Developing |
+|---|---|---|---|---|
+| Thread: Substantive requirements | 25 | All key components of the prompt are addressed (>22) | Most components addressed (20–22) | Prompt addressed minimally (0–20) |
+| Thread: Supported by evidence and reasoning | 25 | Clear flow; major points supported by reading and study materials, pertinent examples, thoughtful analysis, and integration of biblical principles (>22) | Logical flow; points generally supported, with biblical integration (20–22) | Lacks flow or content; points unclear or insufficiently supported (0–20) |
+| Replies | 20 | Each reply addresses a meaningful classmate point, adds substance, and explains agreement or disagreement (>17) | Most replies do so (16–17) | Some replies do so; lacks clarity (0–16) |
+| Composition and style | 10 | Correct grammar; required citations met; references consistent with the current APA style (>9) | Some errors; citation requirements not fully met; references may not be wholly consistent (7–9) | Errors distract; citations not met (0–7) |
+| Thread: word count | 10 | 750 words or more (>9) | 650–749 words (7–9) | 649 or fewer (0–7) |
+| Replies: word count | 10 | At least 3 replies, each 250 words or more (>9) | At least 3 replies, each 200–249 words (7–9) | At least 1 reply, 199 words or fewer (0–7) |
+
+**Submission status:** the final thread is ready to post (not yet posted to Canvas). Original file: [original_src_files/Equality and American Constitutionalism – Module 5.docx](original_src_files/Equality%20and%20American%20Constitutionalism%20–%20Module%205.docx). Markdown version for tracking: [assignments/discussion_thread_equality_american_constitutionalism.md](assignments/discussion_thread_equality_american_constitutionalism.md). Sources cited in the thread: Tocqueville (2012), Crèvecoeur (1782), Fischer (1989), Armitage (2007), Brown (2017), Boulton (1995), Dikötter (2010; publisher to verify, as Walker & Company is a trade press), Jefferson (1774), and King James Bible (2017). Under the course's AI policy, the student writes all prose; see [../../../feedback_log/feedback_tracker.md](../../../feedback_log/feedback_tracker.md). Once posted, save the final text to [assignments/](assignments/) using [../../_templates/assignment_apa7_template.md](../../_templates/assignment_apa7_template.md).
 ---
 
 ## Study Notes
@@ -86,12 +96,12 @@ _None yet. Create one study note per reading in `study_notes/` once the reading 
 
 - [x] All seven readings and the Dr. Ross video are summarized or filed (Armitage summary completed; check its citation details)
 - [ ] Confirm the Dr. Ross video date and title against Canvas, and the Armitage publisher and page numbers against the book (publisher is from memory; not in the student's Word file)
-- [ ] Confirm the Crèvecoeur edition and year, the Tocqueville translation, and the Jefferson edition
+- [x] Crèvecoeur and Jefferson *Summary View* editions confirmed (both Teaching American History). The Declaration edition is still to confirm.
 - [ ] Read Fischer's assigned class-structure pages and take study notes
 - [ ] Read Crèvecoeur, Jefferson (*Summary View* and Declaration), and Tocqueville (DeT) slowly, using Fletcher's method
 - [ ] Check the Declaration annotation at founding.com against the text
 - [ ] Review the APA *Publication Manual* (professor's housekeeping request) and check reference formatting
-- [ ] Rewrite the discussion draft in your own words; verify quotations against your own copies
+- [x] Thread written in the student's own words and filed (see Submission status above)
 - [ ] Post the discussion thread first (Post-First), then read classmates' threads
 - [ ] Post peer replies after your thread is submitted, if assigned
 - [ ] Save the final posted thread to `assignments/` and log any feedback in [../../../feedback_log/feedback_tracker.md](../../../feedback_log/feedback_tracker.md)

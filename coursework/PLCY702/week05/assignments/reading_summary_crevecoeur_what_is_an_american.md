@@ -2,9 +2,9 @@
 
 **Purpose:** Personal reading summary prepared for Week 5 of PLCY 702, covering Letter III of Crèvecoeur's *Letters from an American Farmer*.
 
-**Source:** Teaching American History edition, saved locally as `/Users/martinperezrodriguez/Downloads/What is an American - Teaching American History.pdf` (24 pages). Not yet copied into `original_src_files/`.
+**Source:** Teaching American History online edition, [https://teachingamericanhistory.org/document/what-is-an-american/](https://teachingamericanhistory.org/document/what-is-an-american/). Page dated 1782; text is Letter III from *Letters From an American Farmer*. A local copy is in Downloads (`What is an American - Teaching American History.pdf`), not yet copied into `original_src_files/`.
 
-**Date note:** The Teaching American History file lists the letter as 1782, the year of the first London publication. Prof. Root's Week 5 email says 1784. Confirm which date the course uses before citing it.
+**Date note:** The Teaching American History page dates the letter 1782, the year of its first London publication. Prof. Root's Week 5 email says 1784. Use 1782 for the citation; raise the 1784 date with Prof. Root only if he meant a different text.
 
 ---
 
@@ -13,7 +13,7 @@
 | Parameter | Details |
 |---|---|
 | Course | PLCY 702: Founding Era and the Constitution (Week 5) |
-| Text Citation | Crèvecoeur, J. H. St. John de. (1782). *Letters from an American Farmer*. Letter III, "What is an American?" London: Thomas Davies. |
+| Text Citation | Crèvecoeur, J. H. St. J. de. (1782). *What is an American?* [Letter III from *Letters from an American farmer*]. Teaching American History. https://teachingamericanhistory.org/document/what-is-an-american/ |
 | Document Purpose | Executive Summary and Detailed Summary |
 
 ## I. Executive Summary
@@ -43,7 +43,7 @@ Crèvecoeur, writing as a fictional Pennsylvania farmer, answers the question "W
 
 - **Equality versus hierarchy in the frontier passages.** Crèvecoeur's frontier is violent and unequal in its own way, shaped by lawlessness and relations with Native peoples. He attributes the 1774 Indian hostilities against Virginians to the abuses of frontier traders, who "trade with them" and "defraud the Indians."
 - **Who counts as the "American."** The letter describes European immigrants as its subject. Enslaved Africans and Native peoples are almost absent from the account of who becomes an American, except as objects of frontier violence.
-- **Gratitude to the crown.** Crèvecoeur ends with thanks to "God bless the king, and William Penn" and "that insular government." This complicates a later reading of the letter as an anti-monarchical text. It is pre-Revolutionary in tone, and the letter was first published in 1782, during the war.
+- **Gratitude to the crown.** In the letter's dialogue, a Scottish settler says "God bless the king, and William Penn," and the narrator praises "that insular government." This complicates a later reading of the letter as an anti-monarchical text. It is pre-Revolutionary in tone, and the letter was first published in 1782, during the war.
 
 ## V. Connection to Other Week 5 Readings
 
