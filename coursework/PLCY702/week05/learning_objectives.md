@@ -114,6 +114,7 @@ _None yet. Create one study note per reading in `study_notes/` once the reading 
 - Professor's Module 5 overview and Week 5 email: [study_notes/professor_introduction_week05.md](study_notes/professor_introduction_week05.md)
 - Study notes: [study_notes/](study_notes/) (reading summaries, professor introduction, Dr. Ross transcript)
 - Assignments: [assignments/](assignments/) (discussion thread not yet posted)
+- Feedback: [feedback/week05_class_wide_feedback_equality.md](feedback/week05_class_wide_feedback_equality.md) (Dr. Root's class-wide comments on the Week 5 postings, verbatim)
 - Feedback: [feedback/](feedback/) (empty — no feedback received yet)
 - Original source files: [original_src_files/](original_src_files/) (empty — no uploads yet)
 
