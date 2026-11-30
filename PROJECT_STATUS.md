@@ -150,6 +150,8 @@ _Add a dated entry every session so future sessions pick up instantly. Keep each
 
 - **2026-11-28: Week 5 class-wide feedback saved.** Dr. Root's general feedback on the Week 5 peer postings (verbatim) is in [week05/feedback/week05_class_wide_feedback_equality.md](coursework/PLCY702/week05/feedback/week05_class_wide_feedback_equality.md), logged in `feedback_log/feedback_tracker.md`. Main point: equality in the Founders' sense means no one is born naturally subject to another's dominion. Linked from the Week 5 study guide.
 
+- **2026-11-29: Week 5 reply 1 saved.** Added [discussion_reply_01_week05.md](coursework/PLCY702/week05/assignments/discussion_reply_01_week05.md) (reply to Daniel). Before posting, fix the Crèvecoeur quote ("William Penn himself would not wish for more"), remove the unsupported "shared the same church pew" claim, check that Brown (2017), pp. 13–17 supports the "timeless truths" sentence, and remove the "Links to an external site" text from the references. Replies 2 and 3 are still pending; due Sunday 2026-11-29, 11:59 p.m. ET.
+
 ## 6. Module 6: Book Review Assignment — *Bureaucracy: What Government Agencies Do and Why They Do It* (1989) by James Q. Wilson
 **Assignment:** Critically review *Bureaucracy: What Government Agencies Do and Why They Do It* (1,500–2,000 words, APA format). Assess: central thesis, methods (qualitative/quantitative), main themes, conclusions soundness, weaknesses/oversights, and the book's contribution to public policy literature. Must connect Wilson's insights on institutional barriers (turf, culture, beliefs, red tape, compliance/observability) to modern context (interoperable digital health systems, MLOps, agentic AI) and course frameworks (Birkland, Stone, Week 4 acceptance theory).
 
