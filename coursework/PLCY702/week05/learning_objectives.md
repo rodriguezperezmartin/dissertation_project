@@ -2,7 +2,7 @@
 
 **Course:** PLCY 702: Founding Era and the Constitution (Prof. Erik S. Root)
 **Module:** Week 5 — Discussion: Equality and American Constitutionalism (9 readings + 1 video)
-**Status:** 🔄 Thread and three replies filed (thread Nov. 28, replies Nov. 29, 2026); posting to Canvas is pending. Replies were due Sunday, Nov. 29, 11:59 p.m. ET
+**Status:** ✅ Thread and three peer replies posted to Canvas (thread Nov. 28, replies Nov. 29, 2026). Replies were due Sunday, Nov. 29, 11:59 p.m. ET
 
 ---
 
@@ -83,7 +83,7 @@ All assigned readings and the three student-found scholarly articles are summari
 | Thread: word count | 10 | 750 words or more (>9) | 650–749 words (7–9) | 649 or fewer (0–7) |
 | Replies: word count | 10 | At least 3 replies, each 250 words or more (>9) | At least 3 replies, each 200–249 words (7–9) | At least 1 reply, 199 words or fewer (0–7) |
 
-**Submission status:** the final thread and all three replies are filed (not yet posted to Canvas). Replies: [assignments/discussion_reply_01_week05.md](assignments/discussion_reply_01_week05.md) (Daniel), [assignments/discussion_reply_02_week05.md](assignments/discussion_reply_02_week05.md) (Emmanuel), [assignments/discussion_reply_03_week05.md](assignments/discussion_reply_03_week05.md) (Kuang). Original file: [original_src_files/Equality and American Constitutionalism – Module 5.docx](original_src_files/Equality%20and%20American%20Constitutionalism%20–%20Module%205.docx). Markdown version for tracking: [assignments/discussion_thread_equality_american_constitutionalism.md](assignments/discussion_thread_equality_american_constitutionalism.md). Sources cited in the thread: Tocqueville (2012), Crèvecoeur (1782), Fischer (1989), Armitage (2007), Brown (2017), Boulton (1995), Dikötter (2010; publisher to verify, as Walker & Company is a trade press), Jefferson (1774), and King James Bible (2017). Under the course's AI policy, the student writes all prose; see [../../../feedback_log/feedback_tracker.md](../../../feedback_log/feedback_tracker.md). Once posted, save the final text to [assignments/](assignments/) using [../../_templates/assignment_apa7_template.md](../../_templates/assignment_apa7_template.md).
+**Submission status:** the final thread and all three replies are posted to Canvas. Replies: [assignments/discussion_reply_01_week05.md](assignments/discussion_reply_01_week05.md) (Daniel), [assignments/discussion_reply_02_week05.md](assignments/discussion_reply_02_week05.md) (Emmanuel), [assignments/discussion_reply_03_week05.md](assignments/discussion_reply_03_week05.md) (Kuang). Original file: [original_src_files/Equality and American Constitutionalism – Module 5.docx](original_src_files/Equality%20and%20American%20Constitutionalism%20–%20Module%205.docx). Markdown version for tracking: [assignments/discussion_thread_equality_american_constitutionalism.md](assignments/discussion_thread_equality_american_constitutionalism.md). Sources cited in the thread: Tocqueville (2012), Crèvecoeur (1782), Fischer (1989), Armitage (2007), Brown (2017), Boulton (1995), Dikötter (2010; publisher to verify, as Walker & Company is a trade press), Jefferson (1774), and King James Bible (2017). Under the course's AI policy, the student writes all prose; see [../../../feedback_log/feedback_tracker.md](../../../feedback_log/feedback_tracker.md). Once posted, save the final text to [assignments/](assignments/) using [../../_templates/assignment_apa7_template.md](../../_templates/assignment_apa7_template.md).
 ---
 
 ## Study Notes
@@ -102,8 +102,8 @@ _None yet. Create one study note per reading in `study_notes/` once the reading 
 - [ ] Check the Declaration annotation at founding.com against the text
 - [ ] Review the APA *Publication Manual* (professor's housekeeping request) and check reference formatting
 - [x] Thread and three peer replies written in the student's own words and filed (see Submission status above)
-- [ ] Post the discussion thread first (Post-First), then read classmates' threads
-- [ ] Post the three peer replies on Canvas (due Sunday, Nov. 29, 11:59 p.m. ET)
+- [x] Post the discussion thread first (Post-First), then read classmates' threads
+- [x] Post the three peer replies on Canvas (due Sunday, Nov. 29, 11:59 p.m. ET)
 - [ ] Save the final posted thread to `assignments/` and log any feedback in [../../../feedback_log/feedback_tracker.md](../../../feedback_log/feedback_tracker.md)
 
 ---
@@ -113,7 +113,7 @@ _None yet. Create one study note per reading in `study_notes/` once the reading 
 **Module Materials:**
 - Professor's Module 5 overview and Week 5 email: [study_notes/professor_introduction_week05.md](study_notes/professor_introduction_week05.md)
 - Study notes: [study_notes/](study_notes/) (reading summaries, professor introduction, Dr. Ross transcript)
-- Assignments: [assignments/](assignments/) (final thread and three peer replies; not yet posted to Canvas)
+- Assignments: [assignments/](assignments/) (final thread and three peer replies; posted to Canvas)
 - Feedback: [feedback/week05_class_wide_feedback_equality.md](feedback/week05_class_wide_feedback_equality.md) (Dr. Root's class-wide comments on the Week 5 postings, verbatim)
 - Feedback: [feedback/](feedback/) (empty — no feedback received yet)
 - Original source files: [original_src_files/](original_src_files/) (empty — no uploads yet)
