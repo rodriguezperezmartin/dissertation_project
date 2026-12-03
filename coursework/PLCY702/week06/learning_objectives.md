@@ -1,16 +1,65 @@
-# Week 6 — Learning Objectives & Study Guide
+# Week 6 — The Challenge of the Philadelphia Convention
+
+**Course:** PLCY 702: Founding Era and the Constitution (Prof. Erik S. Root)
+**Module:** Week 6 — Discussion: The Challenge of the Philadelphia Convention (6 readings + 1 video)
+**Status:** 🔄 Introduction and Monday announcement filed (Dec. 3, 2026). Reading list and discussion prompt pending from Canvas.
+
+---
 
 ## Overview
-_Add the instructor's Module 6 overview/announcement here once the syllabus is available._
+Module 6 (The Challenge of the Philadelphia Convention). The Federal Convention of 1787 was authorized to reform the Articles of Confederation but ended up replacing them. This module asks you to identify the public policy problems the Constitution was intended to address and to evaluate its relationship to the principles of American constitutionalism. Full text of the professor's materials: [study_notes/professor_introduction_week06.md](study_notes/professor_introduction_week06.md).
 
 ## Learning Outcomes
-_TBD_
+
+Upon successful completion of this module, you will be able to:
+
+1. Explain the public policy failings that resulted from the Articles of Confederation.
+2. Evaluate James Madison's assessment of the Vices of the Political System of the U.S.
+3. List the stated purposes for a new Constitution.
+4. Assess the role of consent both as a constitutional principle and as a limit to the ideals of constitutionalism.
+
+---
+
+## Course Guidance for This Week
+
+**From Prof. Root (Monday announcement):**
+
+- **Madison's *Vices* is the main focus.** Problems he names: states making war, violating treaties, and endangering neighbors; no common currency and states printing money; too many laws, changed too often; and internal disputes spilling into other states.
+- **Slavery.** Prof. Root asks you to note Madison's words on slavery. He says the Founders found the institution reprehensible, and so did many slaveholders. He asks you to dwell on that.
+- **Consent.** Madison says the only people who are republican are those governed by the consent of the governed.
+- **Motives and the enlarged sphere.** Madison sets aside motives for good character, including religion, and then turns to "enlarging the sphere."
+- **Housekeeping:** review the APA annotation template on Liberty's site. It will help with upcoming assignments.
+- **Meditation:** Ivan Ilyin, *Resistance to Evil by Force*, and Ephesians 4:1–7 (full text in the professor materials).
+
+Full text: [study_notes/professor_introduction_week06.md](study_notes/professor_introduction_week06.md)
+
+---
+
+## Reading List (To Be Confirmed Against Canvas)
+
+| # | Reading | Pages | Status |
+|---|---|---|---|
+| 1 | Madison, *Vices of the Political System of the United States* (1787) | TBD | Main focus per the announcement. Not yet filed. |
+| 2–6 | Remaining Week 6 readings (six readings in the course overview) | TBD | Not yet listed. Confirm on Canvas. |
+| — | Week 6 video (one video in the course overview) | — | Not yet identified. |
+
+---
+
+## Discussion Assignment
+
+The Week 6 discussion prompt has not been received yet. Thread and reply requirements follow the course Discussion Assignment Instructions (see the Week 5 section above).
+
+---
 
 ## Assignments
-_TBD_
+
+_Not yet received._
+
+---
 
 ## Quick Links
-- Assignments: [assignments/](assignments/) (empty — not yet received)
+- Study notes: [study_notes/](study_notes/) (professor introduction and Monday announcement, verbatim)
+- Assignments: [assignments/](assignments/) (empty — discussion prompt not yet received)
 - Feedback: [feedback/](feedback/) (empty — not yet received)
 - Original source files: [original_src_files/](original_src_files/) (empty — not yet uploaded)
 - Course overview: [../course_overview.md](../course_overview.md)
