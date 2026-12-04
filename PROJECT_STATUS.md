@@ -173,6 +173,8 @@ _Add a dated entry every session so future sessions pick up instantly. Keep each
 
 - **2026-12-03: Week 6 video transcript moved and study guide added.** Moved the transcript to `week06/original_src_files/` (from `week06/study_notes/`) as the source record, and drafted a study guide, [professor_video_summary_dr_ross_week06.md](coursework/PLCY702/week06/study_notes/professor_video_summary_dr_ross_week06.md), in `week06/study_notes/`. The guide is drafted from the transcript, so quotations and names should be checked against the video. Linked both in the Week 6 reading table.
 
+- **2026-12-03: Week 6 notes filed.** Added the student's notes on the Virginia Plan and the 1787 Constitution ([notes](coursework/PLCY702/week06/study_notes/notes_week06_virginia_plan_to_constitution.md)) to `week06/study_notes/`. The four-part story is kept word for word, and the plain-terms explanation of point 3 is included under its own heading. Only the formatting was changed, as the student allowed.
+
 ## 6. Module 6: Book Review Assignment — *Bureaucracy: What Government Agencies Do and Why They Do It* (1989) by James Q. Wilson
 **Assignment:** Critically review *Bureaucracy: What Government Agencies Do and Why They Do It* (1,500–2,000 words, APA format). Assess: central thesis, methods (qualitative/quantitative), main themes, conclusions soundness, weaknesses/oversights, and the book's contribution to public policy literature. Must connect Wilson's insights on institutional barriers (turf, culture, beliefs, red tape, compliance/observability) to modern context (interoperable digital health systems, MLOps, agentic AI) and course frameworks (Birkland, Stone, Week 4 acceptance theory).
 

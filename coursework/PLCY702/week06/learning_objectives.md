@@ -63,6 +63,7 @@ _Not yet received._
 
 ## Quick Links
 - Study notes: [study_notes/](study_notes/) (professor introduction and Monday announcement, verbatim)
+- Week 6 notes: [study_notes/notes_week06_virginia_plan_to_constitution.md](study_notes/notes_week06_virginia_plan_to_constitution.md) (Virginia Plan to the 1787 Constitution, in plain terms)
 - Assignments: [assignments/](assignments/) (empty — discussion prompt not yet received)
 - Feedback: [feedback/](feedback/) (empty — not yet received)
 - Original source files: [original_src_files/](original_src_files/) (empty — not yet uploaded)
