@@ -159,6 +159,8 @@ _Add a dated entry every session so future sessions pick up instantly. Keep each
 
 - **2026-12-03: Week 6 Reading 1 study guide saved.** Added [McClellan, Appendix E — *The Declaration of Independence*](coursework/PLCY702/week06/study_notes/reading_summary_mcclellan_appendix_e_declaration.md) (pp. 183–187) to `week06/study_notes/`, from the student's executive summary, and linked it in the Week 6 reading table. Page numbers are from the course reading list and need checking against the student's copy. The remaining Week 6 readings are still to be pasted.
 
+- **2026-12-03: Week 6 Reading 2 study guide saved.** Added [McClellan, Part 3 — *The Achievement of the Philadelphia Convention*](coursework/PLCY702/week06/study_notes/reading_summary_mcclellan_part3_philadelphia_convention.md) (pp. 241–274) to `week06/study_notes/`, from the student's executive summary, and linked it in the Week 6 reading table. Page numbers are from the course reading list and need checking against the student's copy. Also fixed the malformed Week 6 reading table rows (rows 1–2 had extra cells). The Madison *Vices* reading and three more Week 6 readings are still to be pasted or listed from Canvas.
+
 ## 6. Module 6: Book Review Assignment — *Bureaucracy: What Government Agencies Do and Why They Do It* (1989) by James Q. Wilson
 **Assignment:** Critically review *Bureaucracy: What Government Agencies Do and Why They Do It* (1,500–2,000 words, APA format). Assess: central thesis, methods (qualitative/quantitative), main themes, conclusions soundness, weaknesses/oversights, and the book's contribution to public policy literature. Must connect Wilson's insights on institutional barriers (turf, culture, beliefs, red tape, compliance/observability) to modern context (interoperable digital health systems, MLOps, agentic AI) and course frameworks (Birkland, Stone, Week 4 acceptance theory).
 
@@ -191,7 +193,7 @@ _Add a dated entry every session so future sessions pick up instantly. Keep each
 - [x] **Post the Week 5 thread and the three replies to Canvas** (Post-First). Posted 2026-11-29; the posted reply text matches the filed files in `week05/assignments/`.
 - [x] **Week 4 Annotated Bibliography submitted on time** (confirmed 2026-11-24) — [coursework/PLCY702/week04/assignments/final_annotated_bibliography.md](coursework/PLCY702/week04/assignments/final_annotated_bibliography.md)
 - [x] Convert submitted docx files to markdown and add to [coursework/PLCY702/week02/assignments/](coursework/PLCY702/week02/assignments/) (Week 2 thread and replies are filed as Markdown)
-- [ ] **Week 6:** obtain the Madison *Vices* reading and the remaining Week 6 readings and video from Canvas; record their pages in `week06/learning_objectives.md`; log the discussion prompt when received
+- [ ] **Week 6:** Readings 1–2 (McClellan App. E and Part 3) filed. Obtain the Madison *Vices* reading, the three remaining readings, and the video from Canvas; record their pages in `week06/learning_objectives.md`; log the discussion prompt when received
 - [ ] Log any newly discovered academic sources in [capstone/literature_review/](capstone/literature_review/) bibliography
 - [ ] Keep feeding professor feedback into `feedback_log/feedback_tracker.md` as it arrives
 - [ ] Continue LinkedIn outreach to identify 5–10 interview-eligible professionals (clinicians, health IT leads, ministry/PAHO staff) for the eventual Chapter 3 interview requirement — see [capstone/program_requirements/task_tracker.md](capstone/program_requirements/task_tracker.md)

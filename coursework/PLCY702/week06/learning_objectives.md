@@ -39,9 +39,10 @@ Full text: [study_notes/professor_introduction_week06.md](study_notes/professor_
 
 | # | Reading | Pages | Status |
 |---|---|---|---|
-| 1 | McClellan, Appendix E — *The Declaration of Independence* | pp. 183–187 | [Summary](study_notes/reading_summary_mcclellan_appendix_e_declaration.md) | McClellan, J. (2000). *Liberty, order, and justice* (3rd ed.), Appendix E. | Natural rights, consent, grievances, and the baseline for 1787 | TBD |
-| 2 | Madison, *Vices of the Political System of the United States* (1787) | TBD | Main focus per the announcement. Not yet filed. | — | Public policy failings of the Articles; the Vices | TBD |
-| 3–6 | Remaining Week 6 readings (four more of the six in the course overview) | TBD | Not yet listed. Confirm on Canvas. | — | — | — |
+| 1 | McClellan, Appendix E — *The Declaration of Independence* | pp. 183–187 | [Summary](study_notes/reading_summary_mcclellan_appendix_e_declaration.md) |
+| 2 | McClellan, Part 3 — *The Achievement of the Philadelphia Convention* | pp. 241–274 | [Summary](study_notes/reading_summary_mcclellan_part3_philadelphia_convention.md) |
+| 3 | Madison, *Vices of the Political System of the United States* (1787) | TBD | Main focus per the announcement. Not yet filed. |
+| 4–6 | Remaining Week 6 readings (three more of the six in the course overview) | TBD | Not yet listed. Confirm on Canvas. |
 | — | Week 6 video (one video in the course overview) | — | Not yet identified. |
 
 ---
