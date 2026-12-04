@@ -2,7 +2,7 @@
 
 **Course:** PLCY 702: Founding Era and the Constitution (Prof. Erik S. Root)
 **Module:** Week 6 — Discussion: The Challenge of the Philadelphia Convention (6 readings + 1 video)
-**Status:** 🔄 Introduction and Monday announcement filed (Dec. 3, 2026). Reading list and discussion prompt pending from Canvas.
+**Status:** 🔄 Introduction, Monday announcement, six readings, and Dr. Ross's video transcript filed (Dec. 3, 2026). Discussion prompt pending from Canvas.
 
 ---
 
@@ -45,7 +45,7 @@ Full text: [study_notes/professor_introduction_week06.md](study_notes/professor_
 | 4 | Tocqueville, *Democracy in America*, Vol. I, Pt. I, Ch. 8 — *How the Federal Constitution Is Superior to State Constitutions* | pp. 246–276 | [Summary](study_notes/reading_summary_tocqueville_vol1_part1_ch8_federal_superiority.md) |
 | 5 | Madison, *Vices of the Political System of the United States* (1787) | TBD | [Summary](study_notes/reading_summary_madison_vices_of_the_political_system.md) · [Full text](original_src_files/madison_vices_of_the_political_system_1787.md) |
 | 6 | *The Virginia Plan* (May 29, 1787), presented by Edmund Randolph | TBD | [Summary](study_notes/reading_summary_virginia_plan.md) · [Full text](original_src_files/virginia_plan_1787.md) |
-| — | Week 6 video (one video in the course overview) | — | Not yet identified. |
+| Video | Dr. Jason Ross, Week 6 video lecture: *The Challenge of the Philadelphia Convention* | — | [Transcript](study_notes/professor_video_transcript_dr_ross_week06.md) |
 
 ---
 
