@@ -44,7 +44,7 @@ Full text: [study_notes/professor_introduction_week06.md](study_notes/professor_
 | 3 | Tocqueville, *Democracy in America*, Vol. I, Pt. I, Ch. 8 — *Of the Federal Constitution* | pp. 186–200 | [Summary](study_notes/reading_summary_tocqueville_vol1_part1_ch8_federal_constitution.md) |
 | 4 | Tocqueville, *Democracy in America*, Vol. I, Pt. I, Ch. 8 — *How the Federal Constitution Is Superior to State Constitutions* | pp. 246–276 | [Summary](study_notes/reading_summary_tocqueville_vol1_part1_ch8_federal_superiority.md) |
 | 5 | Madison, *Vices of the Political System of the United States* (1787) | TBD | [Summary](study_notes/reading_summary_madison_vices_of_the_political_system.md) · [Full text](original_src_files/madison_vices_of_the_political_system_1787.md) |
-| 6 | Remaining Week 6 reading (one more of the six in the course overview) | TBD | Not yet listed. Confirm on Canvas. |
+| 6 | *The Virginia Plan* (May 29, 1787), presented by Edmund Randolph | TBD | [Summary](study_notes/reading_summary_virginia_plan.md) · [Full text](original_src_files/virginia_plan_1787.md) |
 | — | Week 6 video (one video in the course overview) | — | Not yet identified. |
 
 ---
