@@ -42,8 +42,9 @@ Full text: [study_notes/professor_introduction_week06.md](study_notes/professor_
 | 1 | McClellan, Appendix E — *The Declaration of Independence* | pp. 183–187 | [Summary](study_notes/reading_summary_mcclellan_appendix_e_declaration.md) |
 | 2 | McClellan, Part 3 — *The Achievement of the Philadelphia Convention* | pp. 241–274 | [Summary](study_notes/reading_summary_mcclellan_part3_philadelphia_convention.md) |
 | 3 | Tocqueville, *Democracy in America*, Vol. I, Pt. I, Ch. 8 — *Of the Federal Constitution* | pp. 186–200 | [Summary](study_notes/reading_summary_tocqueville_vol1_part1_ch8_federal_constitution.md) |
-| 4 | Madison, *Vices of the Political System of the United States* (1787) | TBD | Main focus per the announcement. Not yet filed. |
-| 5–6 | Remaining Week 6 readings (two more of the six in the course overview) | TBD | Not yet listed. Confirm on Canvas. |
+| 4 | Tocqueville, *Democracy in America*, Vol. I, Pt. I, Ch. 8 — *How the Federal Constitution Is Superior to State Constitutions* | pp. 246–276 | [Summary](study_notes/reading_summary_tocqueville_vol1_part1_ch8_federal_superiority.md) |
+| 5 | Madison, *Vices of the Political System of the United States* (1787) | TBD | Main focus per the announcement. Not yet filed. |
+| 6 | Remaining Week 6 reading (one more of the six in the course overview) | TBD | Not yet listed. Confirm on Canvas. |
 | — | Week 6 video (one video in the course overview) | — | Not yet identified. |
 
 ---
