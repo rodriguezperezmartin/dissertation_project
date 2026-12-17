@@ -2,7 +2,7 @@
 
 **Course:** PLCY 702: Founding Era and the Constitution (Prof. Erik S. Root)
 **Module:** Week 6 — Discussion: The Challenge of the Philadelphia Convention (6 readings + 1 video)
-**Status:** 🔄 Introduction, Monday announcement, six readings, and Dr. Ross's video transcript filed (Dec. 3, 2026). Discussion prompt pending from Canvas.
+**Status:** ✅ Thread graded **97/100** (Dec. 16, 2026) and three peer replies filed. Prof. Root: "make sure to develop assertions." See [feedback/week06_thread_grade_and_feedback.md](feedback/week06_thread_grade_and_feedback.md). Official prompt text not yet recorded.
 
 ---
 
@@ -51,7 +51,12 @@ Full text: [study_notes/professor_introduction_week06.md](study_notes/professor_
 
 ## Discussion Assignment
 
-The Week 6 discussion prompt has not been received yet. Thread and reply requirements follow the course Discussion Assignment Instructions (see the Week 5 section above).
+The Week 6 discussion prompt has not been recorded in the project files. The thread and replies follow the course Discussion Assignment Instructions (thread ≥750 words, ≥4 scholarly sources; 3 replies ≥250 words, ≥2 sources each).
+
+**Submission status:** thread and three replies filed Dec. 16, 2026.
+- Thread: [assignments/discussion_thread_challenge_of_philadelphia_convention.md](assignments/discussion_thread_challenge_of_philadelphia_convention.md) ([original .docx](<original_src_files/The Challenge of the Philadelphia Convention Module 6.docx>))
+- Replies: [Robert](assignments/discussion_reply_01_week06.md), [Zaria](assignments/discussion_reply_02_week06.md), [Amel](assignments/discussion_reply_03_week06.md) ([original .docx](<original_src_files/Module 6 Peer Responses.docx>))
+- Grade and feedback: **97/100**; "make sure to develop assertions" ([feedback](feedback/week06_thread_grade_and_feedback.md))
 
 ---
 
