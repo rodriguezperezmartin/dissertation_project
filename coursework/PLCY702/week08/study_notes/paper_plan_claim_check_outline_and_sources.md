@@ -176,3 +176,88 @@ Source for all rows: Cámara de Diputados, [chronology](https://www.diputados.go
 | Guatemala as "a unitary presidential republic" | ⚠️ Art. 140 says republican, democratic, and representative. "Unitary" and "presidential" are not in the text. Use the Art. 224 wording (departments and municipalities, decentralized administration). |
 | Guatemala "1985 Constitution, revised in 1993" | ✅ Constitute Project title is "Guatemala 1985 (rev. 1993)." Cite it that way. |
 | Suggested sentence "Unlike the U.S. Constitution's 27 amendments ... modified hundreds of times" | ✅ with a caution: it compares different units. Add the 285-decree figure and note that the U.S. count needs its own cite (for example the National Archives). |
+
+---
+
+## 10. Idea notes for each paragraph (notes only; you write the sentences)
+
+These are note-form ideas, verified quotations, and questions to answer in your own words. They are not draft sentences. Your standing rule (feedback tracker) is that graded prose must be your own. Quotations are checked against the saved texts; translations and the pages marked "verify" must be checked in your copy.
+
+**Quotation reminder:** quote sparingly, and follow each quote with your own explanation (the "develop assertions" feedback).
+
+### 1. Introduction (250 words)
+- **Idea:** Mexico's Jan. 2026 digital-health mandate sits on top of a constitutional order that copied U.S. forms but not U.S. conditions.
+- **Include:** the policy issue (health reform and digital mandates in Mexico), the constitutional concern (stability of supreme law over time), purpose, preview of three moves (form copied, conditions missing, health consequences), thesis last.
+- **Ask yourself:** why should a U.S.-constitutionalism course care about Mexico? (Mexico's text invites the comparison; Tocqueville already made it.)
+
+### 2. U.S. structure (175)
+- **Idea:** two divisions of power, vertical (nation/states) and horizontal (branches).
+- **Quotes:** *Federalist* 45: federal powers "few and defined," state powers "numerous and indefinite." *Federalist* 51: "a double security arises to the rights of the people." Tenth Amendment: powers "not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people."
+- **Ask yourself:** what does "double security" protect, and why does health policy sit mostly with states in this design?
+
+### 3. U.S. supremacy and a high bar (175)
+- **Idea:** the Constitution is supreme, and changing it is hard on purpose.
+- **Quotes:** Art. VI, cl. 2 ("the supreme Law of the Land ... any Thing in the Constitution or Laws of any State to the Contrary notwithstanding"); Art. V (ratification "by the Legislatures of three fourths of the several States").
+- **Ask yourself:** how does a high bar make long-term policy more predictable?
+
+### 4. Mexico copied the form (175)
+- **Idea:** side-by-side texts show the same architecture.
+- **Quotes (translation, rev. 2015; check Spanish):** Art. 40 ("free and sovereign States in everything related to its domestic regime, but united in a federation"); Art. 124 ("powers not expressly granted ... reserved to the States"); Art. 133 ("the supreme law of the country ... despite any contradictory provision" in state law).
+- **Tocqueville:** adopted the letter of the U.S. federal constitution without its mores (per your Week 6 summary; **verify pp. 246–276 in your copy**).
+- **Careful:** Art. 124 says "expressly," and the Tenth Amendment says "delegated." Is the difference meaningful, or only translation? Say only what you can defend.
+
+### 5. The comparison is textual (175; merge with 4 if long)
+- **Idea:** because the copy is real, the gap must lie in conditions, not text.
+- **Compare:** Art. 135 (two-thirds of Congress members present + a majority of state legislatures) with U.S. Art. V.
+- **Ask yourself:** is a lower amendment bar a weakness, a feature, or just a different design? Sartori's real/nominal/façade distinction is one way to test whether a text constrains power in practice.
+
+### 6. Different inheritance (175)
+- **Idea:** the U.S. text grew from centuries of limits on the sovereign.
+- **Points:** Magna Carta (1215), Petition of Right (1628), English Bill of Rights (1689), growth of Parliament (McClellan, Week 1 notes); colonial compacts to state constitutions to 1787 (Lutz); Massachusetts (1780) convention-and-ratification model.
+- **Careful (Madrazo):** Mexico had colonial *ayuntamientos* and a doctrine that sovereignty reverted to the kingdom's representatives. Frame the difference as a different inheritance, not an absence.
+
+### 7. The sovereign who stays (200)
+- **Idea:** the U.S. imagines the popular sovereign as appearing at the founding and then receding. Mexico imagines it as present.
+- **Quotes:** Art. 39: "People, at all times have the inalienable right to change or modify its form of government." Madrazo: revolution "has come to be imagined as ongoing and the popular sovereign is recurrently imagined as a standing presence."
+- **Ask yourself:** how does a standing sovereign affect the authority of any written policy mandate?
+
+### 8. Ambiguity by coexistence (200)
+- **Idea:** the same text holds supremacy (Art. 133), inviolability (Art. 136), and the standing right (Art. 39), plus a lower amendment bar (Art. 135).
+- **Madrazo:** the "right to revolution" is a "contested interpretation" of Art. 39; legal opinion channels it through the amendment procedure. It was invoked by the Zapatistas (1994), López Obrador (2006), and Mireles (2014).
+- **Fact:** Arts. 39 and 136 have never been amended. The Cámara's pages list both "Sin reforma."
+- **Ask yourself:** where exactly is the ambiguity, in the text, in its interpretation, or in political practice? Choose and defend one.
+
+### 9. Stability and veneration (175)
+- **Idea:** the Founders already debated how often to revisit a constitution.
+- **Quotes:** *Federalist* 49: frequent appeals "deprive the government of that veneration which time bestows on everything, and without which perhaps the wisest and freest governments would not possess the requisite stability"; recourse to the people for "great and extraordinary occasions." Jefferson (1789): "The earth belongs always to the living generation."
+- **Ask yourself:** which side explains Mexico's pattern better, Madison's stability or Jefferson's renewal? Does Mexico's high rate of amendment show instability or an adaptable text?
+
+### 10. Health: the constitutional hook (175)
+- **Idea:** Mexico's text makes health a right and shares competence between levels of government.
+- **Quote:** Art. 4: "Every person has the right to health protection. The law shall determine the bases and terms to access health services and shall establish the competence of the Federation and the Local Governments." (The translation says "sanitation" for the Art. 73, item XVI reference; check the Spanish term.)
+- **Facts:** Art. 4 amended 23 times; decree No. 242 (May 8, 2020) enshrined a "health system for well-being"; decree No. 271 (Jan. 17, 2025) added a paragraph.
+- **Contrast:** the U.S. has no constitutional health right, and its structure leaves health mostly to the states under enumerated and reserved powers. Verify any U.S. claim you add.
+- **Secondary:** Leite et al. (2011), Rotulo et al. (2020).
+
+### 11. Health: the reform pattern (200)
+- **Idea:** Seguro Popular was replaced in 2020 by a more centralized system (INSABI), and constitutional text followed.
+- **Béland et al. (2024):** attribute the pattern to weak subnational administrative capacity, weak state-level checks, and corruption, producing a self-undermining feedback loop (**verify in the article**).
+- **Also:** Reich (2020); Cortés-Adame & Gómez-Dantés (2025).
+- **Must include:** the rival explanation (administrative capacity) next to your constitutional one. Say what each explains and what neither proves.
+- **Fairness:** the U.S. also shows volatile health policy (Béland's U.S. case, to verify).
+
+### 12. Health: the 2026 mandate (150)
+- **Idea:** a legal mandate without funded capability invites the same pattern.
+- **Evidence:** your Mexico case study (Jan. 15, 2026 DOF decree; **primary text not saved**, so cite carefully); Transform Health (2025) on the "historical fragmentation" of the National Health System and on NOM-024 being outdated (grey literature).
+- **Guatemala contrast:** local institutions delivering digital health (Alvarado et al., 2022; Venzor Strader et al., 2025). Guatemala's Art. 224 decentralizes administration to departments and municipalities.
+- **Ask yourself:** what does the Guatemala contrast show about local capacity versus central mandates, without claiming more than the sources do?
+
+### 13. Counterargument (150)
+- **Idea:** Arts. 133 and 136 make the Constitution supreme and inviolable, so is the ambiguity real?
+- **Points to weigh:** Madrazo says official legal opinion channels Art. 39 through amendment. Mexico's text is long and detailed, so frequent amendment may reflect detail, not instability. 285 decrees and 844 modifications versus 27 U.S. amendments compares different units.
+- **Answer honestly:** what does your argument still show after these points?
+
+### 14. Conclusion (200)
+- **Idea:** the lesson for policy is constitutional design and local capacity, not copying text.
+- **Tie to your research:** what a digital-health policy needs from the constitutional order it is built into; what the capstone will test.
+- **Avoid:** introducing new evidence.
