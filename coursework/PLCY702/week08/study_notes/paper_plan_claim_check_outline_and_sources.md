@@ -1,5 +1,7 @@
 # Week 8 Paper Plan: Claim Check, Outline, and Source Map
 
+> **Reference file.** For the current paper, open [00_PAPER_current.md](../assignments/00_PAPER_current.md). For the short to-do list, open [00_TODO.md](../assignments/00_TODO.md). This plan holds the detailed checks and source lists.
+
 **Assignment:** Constitutionalism and American Public Policy paper (300 pts). Due **Friday, Dec. 18, 2026, 11:59 p.m. ET**. First submission is graded.
 **Prepared:** Dec. 18, 2026. This is a planning document. The paper's prose must be the student's own (course AI policy).
 **Research tie-in:** the capstone question (Week 4 wording): how constitutional divisions of authority between central governments and local institutions (public and private) shape incentive-based digital health policy in emerging economies. Mexico is the case. Guatemala is contrast only.
