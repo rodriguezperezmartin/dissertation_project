@@ -14,6 +14,8 @@
 | H2 2027 | Phase 2 expansion: radiotherapy, laboratory services, diagnostic imaging, more complex treatments (additional cancers, kidney disease). |
 | 2028 (target) | Government expects to consolidate universal access to essential medicines, specialist referrals, hospitalization, and long-term chronic disease follow-up. |
 
+> **Verification note (Dec. 18, 2026):** the primary text of the Jan. 15, 2026 DOF decree is now saved ([PDF](../../coursework/PLCY702/week08/original_src_files/source_pdfs/dof_2026_01_15_decreto_reforma_ley_general_de_salud.pdf)). It is an omnibus General Health Law reform that adds Chapter VI Bis, "Salud Digital" (Arts. 71 Bis to 71 Octies). In my search of its text, the words *interoperabilidad*, *expediente clínico*, and *papel* do not appear. It defines digital health, lists purposes, tasks the Secretaría de Salud with implementation provisions for public institutions of the National Health System, and says public providers "deberán considerar" listed aspects. The statements above in the Jan. 15, 2026 row (mandatory nationwide EHR and interoperability; paper-only records no longer valid) are **not found in this decree**. They may come from other instruments (for example NOM-024) or from the grey sources cited. Re-check before relying on them.
+
 ## Key Facts & Figures
 - Mexico's digital health market: ~US$2.86 billion (2024), second-largest in Latin America; telemedicine adoption up 150% since 2020.
 - Public health spending: ~2.7% of GDP vs. OECD average of 7.6%.
