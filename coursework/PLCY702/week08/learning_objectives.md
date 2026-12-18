@@ -2,7 +2,7 @@
 
 **Course:** PLCY 702: Founding Era and the Constitution (Prof. Erik S. Root)
 **Module:** Week 8 — Ratification and the Legacy of American Constitutionalism (7 reading items, several containing multiple documents, + 3 videos)
-**Status:** 🔄 Introduction, announcement, assignment instructions, reading list, and all three videos (transcripts and study guides) filed (Dec. 16, 2026). Reading summaries pending.
+**Status:** ✅ All Week 8 readings and videos filed with originals and study guides (Dec. 18, 2026). Verification notes added where guides disagreed with sources. The paper (due Friday) is not started.
 
 ---
 
@@ -78,11 +78,11 @@ Full announcement: [study_notes/professor_introduction_week08.md](study_notes/pr
 |---|---|---|---|
 | 1 | McClellan, *Liberty, Order, and Justice* | pp. 381–427 | ✅ [Summary](study_notes/reading_summary_mcclellan_ratification_and_bill_of_rights.md) (student summary; section title and pages to verify) |
 | 2 | Lutz, *The Origins of American Constitutionalism* | pp. 49–88 | ✅ [Summary](study_notes/reading_summary_lutz_origins_of_american_constitutionalism.md) (student summary; year and publisher to confirm) |
-| 3 | Correspondence on a Bill of Rights (1787–1789) | — | ⏳ Pending |
-| 4 | *Federalist* No. 49 | — | ⏳ Pending |
-| 5 | Letter from Thomas Jefferson to James Madison (1789) | — | ⏳ Pending |
-| 6 | Timeline of the Essential Antifederalists | — | ⏳ Pending |
-| 7 | Essential Federalist Papers | — | ⏳ Pending (paper numbers to confirm) |
+| 3 | Correspondence on a Bill of Rights (1787–1789): Jefferson to Madison, Dec. 20, 1787; Madison to Jefferson, Oct. 17, 1788; Jefferson to Madison, Mar. 15, 1789 (National Constitution Center) | — | ✅ Full text and study guide filed: [full text](original_src_files/correspondence_on_a_bill_of_rights_1787_1789_full_text.md), [study guide](study_notes/reading_study_guide_correspondence_on_a_bill_of_rights.md) |
+| 4 | *Federalist* No. 49 (Madison, Feb. 5, 1788) | — | ✅ Full text and study guide filed: [full text](original_src_files/federalist_no_49_full_text.md), [study guide](study_notes/reading_study_guide_federalist_no_49.md). This is the source of the module's fourth learning outcome ("veneration" quotation) |
+| 5 | Letter from Thomas Jefferson to James Madison (Sept. 6, 1789), "The Earth Belongs to the Living" | — | ✅ Full text and study guide filed: [full text](original_src_files/jefferson_to_madison_sept_6_1789_earth_belongs_to_the_living_full_text.md), [study guide](study_notes/reading_study_guide_jefferson_to_madison_sept_1789.md). A different letter from the Mar. 15, 1789 one in Reading 3 |
+| 6 | Timeline of the Essential Antifederalists (The American Founding) | — | ✅ Full text: [text](original_src_files/timeline_essential_antifederalists_full_text.md), [PDF](original_src_files/source_pdfs/timeline_essential_antifederalists_the_american_founding.pdf). Guide: [study guide](study_notes/reading_study_guide_timeline_of_essential_anti_federalists.md) (⚠️ **the guide does not match the timeline; see its verification note**). The timeline summarizes 17 entries, but the original Anti-Federalist essays themselves are not saved |
+| 7 | Essential Federalist Papers (15 papers: Nos. 1, 9, 10, 37, 38, 39, 40, 45, 49, 51, 63, 70, 71, 78, 84) | — | ✅ All 15 full texts filed in [original_src_files/federalist_papers/](original_src_files/federalist_papers/) (No. 49 in [original_src_files/federalist_no_49_full_text.md](original_src_files/federalist_no_49_full_text.md); No. 84 replaced with the complete text and its [PDF](original_src_files/source_pdfs/federalist_no_84_the_american_founding.pdf)). Guides: [master guide](study_notes/reading_study_guide_15_essential_federalist_papers.md); [12 individual guides](study_notes/federalist_papers/README.md) (Nos. 1, 9, 10, 37, 38, 39, 40, 45, 51, 63, 70, 71); [No. 49](study_notes/reading_study_guide_federalist_no_49.md); paraphrases of [No. 78](study_notes/federalist_no_78_alexander_hamilton_detailed_paraphrase_analysis.md) and [No. 84](study_notes/federalist_no_84_alexander_hamilton_detailed_paraphrase_analysis.md) |
 | Video 1 | GL: Colonial and British Origins of the Bill of Rights (C-SPAN, Session 1 of 6) | — | ✅ Transcript and study guide filed: [transcript](original_src_files/gl_colonial_and_british_origins_bill_of_rights_transcript.md), [study guide](study_notes/video_study_guide_gl_colonial_and_british_origins_bill_of_rights.md) |
 | Video 2 | GL: State Origins of the Bill of Rights (C-SPAN, Session 2 of 6) | — | ✅ Transcript and study guide filed: [transcript](original_src_files/gl_state_origins_bill_of_rights_transcript.md), [study guide](study_notes/video_study_guide_gl_state_origins_bill_of_rights.md) |
 | Video 3 | Dr. Ross: Ratification and the Legacy of American Constitutionalism | — | ✅ Transcript and study guide filed: [transcript](original_src_files/professor_video_transcript_dr_ross_week08.md), [study guide](study_notes/video_study_guide_dr_ross_ratification_legacy.md) |
@@ -106,3 +106,14 @@ Full announcement: [study_notes/professor_introduction_week08.md](study_notes/pr
 - Feedback: [feedback/](feedback/)
 - Original source files: [original_src_files/](original_src_files/)
 - Course overview: [../course_overview.md](../course_overview.md)
+
+
+---
+
+## Verification Log (Dec. 18, 2026)
+
+- **Federalist papers:** every quotation in the master guide and the 12 new guides was checked against the saved texts. Four paraphrases that were presented as quotations (Nos. 9, 39, 71) were corrected, and one wording issue in No. 63 was fixed.
+- **Federalist 84:** the previous text was truncated; replaced with the complete text from the PDF. The paraphrase analysis contains claims not found in the paper (see its note).
+- **Antifederalist guide:** materially inconsistent with the assigned timeline (names, quotations, and entries not in the source). See its verification note before using any detail.
+- **Jefferson 1789, correspondence, Federalist 49 guides:** key quotations confirmed in the saved texts.
+- **Not verified:** the three video transcripts (cleaned, not verbatim) and the video study guides, McClellan and Lutz summaries (book text unavailable), and the original source PDFs of the Federalist papers (other than No. 84).
