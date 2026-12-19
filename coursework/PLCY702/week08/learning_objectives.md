@@ -2,7 +2,7 @@
 
 **Course:** PLCY 702: Founding Era and the Constitution (Prof. Erik S. Root)
 **Module:** Week 8 — Ratification and the Legacy of American Constitutionalism (7 reading items, several containing multiple documents, + 3 videos)
-**Status:** ✅ All Week 8 readings and videos filed with originals and study guides (Dec. 18, 2026). Verification notes added where guides disagreed with sources. The paper (due Friday) is not started.
+**Status:** ✅ All Week 8 readings and videos filed with originals and study guides (Dec. 18, 2026). Verification notes added where guides disagreed with sources. **The paper "Constitutionalism and American Public Policy: Federal Design, Institutional Ambiguity, and Health Reform in Mexico" was submitted Dec. 18, 2026 (before the 11:59 p.m. ET deadline); grade pending.** Final version: `assignments/00_PAPER_current.docx` / `.md` (copy in `original_src_files/`).
 
 ---
 
